@@ -78,7 +78,7 @@ Christian faith cannot accept "revelations" that claim to surpass or correct the
 
 TODO: Faith and Charity
 
-TODO: finish Justification
+TODO: Grace and Merit - after Justification
 
 TODO: CCC 422 - 429
 
