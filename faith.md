@@ -119,6 +119,8 @@ TODO: Merit and Holiness - after Grace
 
 TODO: CCC 422 - 429
 
+TODO: Sin - after Charity since it wounds it
+
 Jesus — the Eternal Son of God Made Man
 Paragraph 423 affirms that Jesus of Nazareth, born at Bethlehem under Herod and Caesar, is “the eternal Son of God made man”, who “came from God,” “descended from heaven,” and “came in the flesh.” The Catechism cites John 1:14: “The Word became flesh and dwelt among us, full of grace and truth; we have beheld his glory, glory as of the only Son from the Father… and from his fullness have we all received, grace upon grace.”
 
