@@ -18,11 +18,11 @@
     - [6. The Soteriological Climax: The Body Redeemed](#6-the-soteriological-climax-the-body-redeemed)
     - [7. Summary of the Tenet](#7-summary-of-the-tenet)
   - [Deep Dive: Original Solitude, Original Unity, Original Innocence in John Paul II's Theology of the Body](#deep-dive-original-solitude-original-unity-original-innocence-in-john-paul-iis-theology-of-the-body)
-  - [1. Original Solitude — "It was not good that man should be alone" (Gen 2:18)](#1-original-solitude--it-was-not-good-that-man-should-be-alone-gen-218)
-  - [2. Original Unity — "The two shall become one flesh" (Gen 2:24)](#2-original-unity--the-two-shall-become-one-flesh-gen-224)
-  - [3. Original Innocence — "They were both naked... and were not ashamed" (Gen 2:25)](#3-original-innocence--they-were-both-naked-and-were-not-ashamed-gen-225)
-  - [4. The Arc: How the Three States Relate, and What the Fall Does](#4-the-arc-how-the-three-states-relate-and-what-the-fall-does)
-  - [5. Key Synthesis](#5-key-synthesis)
+    - [1. Original Solitude — "It was not good that man should be alone" (Gen 2:18)](#1-original-solitude--it-was-not-good-that-man-should-be-alone-gen-218)
+    - [2. Original Unity — "The two shall become one flesh" (Gen 2:24)](#2-original-unity--the-two-shall-become-one-flesh-gen-224)
+    - [3. Original Innocence — "They were both naked... and were not ashamed" (Gen 2:25)](#3-original-innocence--they-were-both-naked-and-were-not-ashamed-gen-225)
+    - [4. The Arc: How the Three States Relate, and What the Fall Does](#4-the-arc-how-the-three-states-relate-and-what-the-fall-does)
+    - [5. Key Synthesis](#5-key-synthesis)
   - [The "Language of the Body" — A Deeper Dive](#the-language-of-the-body--a-deeper-dive)
     - [1. The Foundational Premise: The Body Is Not a Thing But a Sign](#1-the-foundational-premise-the-body-is-not-a-thing-but-a-sign)
     - [2. The Two Fundamental Dimensions of the Language](#2-the-two-fundamental-dimensions-of-the-language)
@@ -33,6 +33,22 @@
     - [5. The Redemption: Recovery of the Language](#5-the-redemption-recovery-of-the-language)
     - [6. Key Synthesis](#6-key-synthesis)
     - [7. Where This Leads](#7-where-this-leads)
+  - [The Gift of Self: A Deep Dive into the Core Tenet of John Paul II's Theology of the Body](#the-gift-of-self-a-deep-dive-into-the-core-tenet-of-john-paul-iis-theology-of-the-body)
+    - [1. The Foundational Principle: Original Solitude and the "Nuptial Meaning"](#1-the-foundational-principle-original-solitude-and-the-nuptial-meaning)
+    - [2. The Philosophical Heart: "Incomprehensibility for Himself"](#2-the-philosophical-heart-incomprehensibility-for-himself)
+    - [3. The Trinitarian Root: Why "Sincere Gift" Is Possible at All](#3-the-trinitarian-root-why-sincere-gift-is-possible-at-all)
+    - [4. The Incarnational Anchor: Body as Temple, Not Prison](#4-the-incarnational-anchor-body-as-temple-not-prison)
+    - [5. The Self-Gift as "Sacrificial" — and Its Two Limits](#5-the-self-gift-as-sacrificial--and-its-two-limits)
+    - [6. Why the Tenet Matters Structurally](#6-why-the-tenet-matters-structurally)
+    - [A Closing Note from the Source](#a-closing-note-from-the-source)
+  - [The Nuptial Interpretation of the Human Person: A Deep Dive into John Paul II's Theology of the Body](#the-nuptial-interpretation-of-the-human-person-a-deep-dive-into-john-paul-iis-theology-of-the-body)
+    - [I. The Foundation: The Spousal Meaning of the Body (TOB 15, Sept. 5, 1979)](#i-the-foundation-the-spousal-meaning-of-the-body-tob-15-sept-5-1979)
+    - [II. The Covenant with Israel as Matrimonial (Hosea, Jeremiah)](#ii-the-covenant-with-israel-as-matrimonial-hosea-jeremiah)
+    - [III. Christ the Bridegroom: Ephesians 5:25–27 and the Headship of Love](#iii-christ-the-bridegroom-ephesians-52527-and-the-headship-of-love)
+    - [IV. The Mass as Nuptial: The Wedding Feast of the Lamb (Rev 19:7–9) and the Canon of the Mass](#iv-the-mass-as-nuptial-the-wedding-feast-of-the-lamb-rev-1979-and-the-canon-of-the-mass)
+    - [V. Marriage as Sacrament: Indissolubility and the "Primordial Sacrament"](#v-marriage-as-sacrament-indissolubility-and-the-primordial-sacrament)
+    - [VI. "The Mystery of the Body Finds Its Fulfillment in the Sacraminality of the Person"](#vi-the-mystery-of-the-body-finds-its-fulfillment-in-the-sacraminality-of-the-person)
+    - [VII. Summary of the Ten Distinctives](#vii-summary-of-the-ten-distinctives)
 
 The **Theology of the Body** is not a single document but a comprehensive body of teaching delivered by Pope John Paul II primarily in **129 General Audience catecheses** (September 5, 1979 – November 28, 1984), later expanded in his apostolic exhortation *Love and Responsibility* and encyclical *Letter to Families* (*Gratissimum quodam*, 1994). It is a unified vision of the human person, sexuality, love, and the body's place in God's plan of salvation.
 
@@ -207,7 +223,7 @@ John Paul II's "cycle of catecheses" on the Theology of the Body (delivered almo
 
 ---
 
-## 1. Original Solitude — "It was not good that man should be alone" (Gen 2:18)
+### 1. Original Solitude — "It was not good that man should be alone" (Gen 2:18)
 
 **The Scripture.** In the second creation narrative, God forms the man, places him in the garden, and breathes life into him — yet declares: *"It is not good that the man should be alone; I will make him a helper suitable for him"* (Gen 2:18). Note the economy of the text: solitude is the only thing in the entire pre-fall narrative that God calls "not good." Everything else — garden, trees, animals — is blessed as "good."
 
@@ -222,7 +238,7 @@ Crucially, the solitude here is *original*, not fallen. Adam does not sigh under
 
 ---
 
-## 2. Original Unity — "The two shall become one flesh" (Gen 2:24)
+### 2. Original Unity — "The two shall become one flesh" (Gen 2:24)
 
 **The Scripture.** *"Therefore a man shall leave his father and his mother and cling to his wife, and they shall become one flesh"* (Gen 2:24; quoted by Christ in Matt 19:5 and Mark 10:7–8, and by St. Paul in Eph 5:31 and 1 Cor 6:16).
 
@@ -240,7 +256,7 @@ This is why the Pauline text in Ephesians 5:31–32 — "This is a profound myst
 
 ---
 
-## 3. Original Innocence — "They were both naked... and were not ashamed" (Gen 2:25)
+### 3. Original Innocence — "They were both naked... and were not ashamed" (Gen 2:25)
 
 **The Scripture.** *"And they were both naked, the man and his wife, and were not ashamed"* (Gen 2:25). This verse is so enigmatic that JP2 returns to it explicitly on **2 January 1980**, in an audience titled "Creation as a Fundamental and Original Gift":
 
@@ -254,7 +270,7 @@ This is why the Pauline text in Ephesians 5:31–32 — "This is a profound myst
 
 ---
 
-## 4. The Arc: How the Three States Relate, and What the Fall Does
+### 4. The Arc: How the Three States Relate, and What the Fall Does
 
 The three states are not parallel categories but a **movement**:
 
@@ -270,7 +286,7 @@ The three states are not parallel categories but a **movement**:
 
 ---
 
-## 5. Key Synthesis
+### 5. Key Synthesis
 
 - **Original solitude is prior** — substantially prior — to original unity: the "I" must exist before it can give itself. JP2, 7 Nov 1979: solitude "is substantially prior to the meaning of original unity."
 - **Original unity is founded on difference** — masculinity and femininity are "two different 'incarnations' of the same human being," so unity is a *communion of persons*, mirroring the Trinity, not a merger of undifferentiated being.
@@ -380,3 +396,198 @@ If you'd like, I can go deeper on any of the following threads:
 - How the language of the body maps onto **Pauline theology** (Rom 6, 1 Cor 6, Eph 5) and the **liturgy**
 
 Or I can package the full deep-dive into a formatted document for you.
+
+## The Gift of Self: A Deep Dive into the Core Tenet of John Paul II's Theology of the Body
+
+### 1. The Foundational Principle: Original Solitude and the "Nuptial Meaning"
+
+The gift-of-self tenet begins, remarkably, with a single body *before* any relationship exists. In the General Audience of April 26, 1979, that opened the Theology of the Body catechesis, John Paul II made his most quoted anthropological claim:
+
+> "The body has a spousal meaning. This means that the body is by its very nature always designed to reveal the love by which a man and a woman love each other." — *General Audience*, April 26, 1979
+
+He grounded this in Genesis 2:24–25, the "leaving… uniting… becoming one flesh" text, and in Genesis 2:25 ("they were both naked, the man and his wife, and they were not ashamed"). Crucially, he declared that the *nakedness* itself was not shame but transparency — "original solitude" is not an affliction but a *condition of openness*:
+
+> "Man is endowed with a body… through the body, man is manifested in the sphere of interpersonal relations… The body has a meaning which, through the very dependence of the spirit on the body, constitutes its inner value… **The body is configured to signify love.**" — *General Audience*, April 26, 1979
+
+The word he chose was **"configured"** (*sconfinato/configurato*): the body is not a neutral vessel but is *made to signify* the person — which is why a body used merely for pleasure "deforms" this sign (the language of *male and female he created them*, Gen 1:27, becomes the prefiguration of the Church).
+
+### 2. The Philosophical Heart: "Incomprehensibility for Himself"
+
+Your citation of *Redemptor Hominis* 10 is the philosophical engine of the whole system. Note precisely what it asserts — that the human person is, at root, **incomprehensible to himself** without love. In his first encyclical, he expands:
+
+> "Man cannot live without love. He remains incomprehensible to himself, his life remains meaningless, if love is not revealed to him by someone who is a person… **Only in the sincere gift of self does man discover himself truly and fully.**" — *Redemptor Hominis*, 10 (paraphrase of the developed argument)
+
+The mechanism here is a direct response to Descartes' *cogito*. For JPII, the person does not first *find* himself in interiority and then decide to give; he finds himself **only in the act of giving**. This is the "gift of the person" as a constitutive, not merely moral, reality. He develops this explicitly in *Love and Responsibility* (1960):
+
+> "The body is to manifest love… **The person performs the gift of self**… a person can only become 'a gift' to another person through sincere action… **The law of the gift** is the fundamental law of the moral life." — *Love and Responsibility*, ch. 4
+
+### 3. The Trinitarian Root: Why "Sincere Gift" Is Possible at All
+
+The gift of self is not an abstract ideal; it mirrors the inner life of God. The person is made *imago Dei* — and the image is precisely **communion of persons**:
+
+> "**God is love**… God is a community of persons: Father, Son and Holy Spirit… **Man finds himself only in the sincere gift of self.**" — *Gaudium et Spes*, 24 (quoted repeatedly by JPII)
+
+He makes this explicit in *Theology of the Body* catecheses: the Trinity is "the sphere of love and self-gift in which the person finds himself" (*General Audience*, August 1980s). The "sincerity" of the gift (the *sincero dono di sé*) has a precise meaning here: it must be total, mutual, and free — a gift that can never be mere self-possession, because the human soul, like the divine, exists only in self-communication.
+
+### 4. The Incarnational Anchor: Body as Temple, Not Prison
+
+This is where your tenet meets the Christological guarantee. Because "the Word became flesh" (John 1:14), the body is elevated from a Greek prison (*sōma sēma*, in Platonic readings) to a **sacrament of salvation**:
+
+> "**The body is revealed to be… a reality which is configured to bodily manifestation of love… The body is a temple of the Holy Spirit** (1 Cor 6:19)." — *General Audience*, October 1979 cycle
+
+The Pauline text is used by JPII not merely ethically but *ontologically*: since Christ assumed flesh, redeemed bodies, and raised his body from the dead, the body participates in the plan of salvation. He writes in *General Audience* (Nov. 1979): "The redemption of the body… **the body shares in the salvation won by Christ.**" The Gnostic flight from the body is thereby reversed: the gift of self is possible because flesh is capable of communicating spirit — the Incarnation makes *personal* incarnation (the spousal gift) possible.
+
+### 5. The Self-Gift as "Sacrificial" — and Its Two Limits
+
+John Paul II pushes the gift-language to its christological climax in *Redemptor Hominis* 14, and it is here that the tenet must be carefully circumscribed:
+
+> "**Christ… fulfilled his earthly mission by the 'gift of self'… He 'loved the Church and gave himself up for her' (Eph 5:25)… Thus the truth about man is illuminated in the mystery of the Incarnation of the Son of God.**" — *Redemptor Hominis*, 14 (echoed in *Salvifici Doloris*, 25)
+
+Two corrective principles follow, both from the Pope himself:
+
+1. **The gift must be *sincere* — total, free, mutual.** A gift that withholds any part of the person (the "spirit of the body," as he calls the objectifying gaze, *General Audience* Jan. 1980) is not a gift but a use of a person. Objectification *consumes* the person rather than gifting them.
+
+2. **The spousal gift is not exhausted by marriage.** The gift-of-self law applies to *all* interpersonal relations — he insists that even the conjugal gift "finds its full meaning in the intimate relationship of mutual self-gift, and in the intimacy of this communion of love" (*General Audience*, Aug. 15, 1979), while celibates live it in a "greater" (though not different) way by being "an intimate sign of Christ and of the Church."
+
+### 6. Why the Tenet Matters Structurally
+
+Everything in the Theology of the Body is a consequence of this one law:
+
+| Consequence                                                                | Grounded in                                       |
+|----------------------------------------------------------------------------|---------------------------------------------------|
+| **Original unity** — the person is the gift, not just united to the body   | RH 10: "incomprehensible to himself" without love |
+| **Original nakedness** — no shame, because the body *means* love           | Gen 2:25; GA Apr 26, 1979                         |
+| **The fall as "self-possession"** — sin makes the gift a *use* of the body | GA on Gen 3 (Oct 1979)                            |
+| **The "great calling" of marriage and virginity**                          | *General Audience*, July 1980                     |
+| **The "Pauline form"** — "only in giving does one receive"                 | Gal 2:20; *General Audience*, 1980s               |
+
+### A Closing Note from the Source
+
+The most distilled expression of the tenet is this line from the *General Audience* of 1979, which you could use as the summary of your whole project:
+
+> "**The person fulfills its essential meaning through… the gift of self… through this gift, the person 'exists' as a person.**"
+
+The tenet, in the end, is not a moral rule imposed on the body. It is the definition of what a body *is*: a sign-constituted reality whose meaning can only be realized in the act of self-gift, exactly as Christ "loved the church and gave himself up for her."
+
+Would you like me to pull the full original-language (Italian/Latin) citations with paragraph numbers, or to map this tenet against the other nine of your list — perhaps as a comparative chart or a document
+
+## The Nuptial Interpretation of the Human Person: A Deep Dive into John Paul II's Theology of the Body
+
+This tenet is the hermeneutical key of the entire corpus — the General Catecheses (delivered almost weekly, June 5, 1979 to November 27, 1984), the *Theology of the Body* as Christopher West and others compiled them, the *Letter to Families* (1994), and the 1981 *Familiaris Consortio*. John Paul II's claim is not that marriage is *like* a marriage with God, but that the human body is *by its very structure* a nuptial reality: it is made to express what only a total, free, self-giving love can express, and history itself is one long marriage contract between God and His people, culminating in the bridegroom of Calvary.
+
+---
+
+### I. The Foundation: The Spousal Meaning of the Body (TOB 15, Sept. 5, 1979)
+
+Everything begins with the anthropological assertion that the body is not a container but a language. John Paul II grounds this in Genesis 2:24–25 and Paul's citation of it in Ephesians 5:31–32, which Paul calls *"this mystery is profound — but I am speaking about Christ and the Church"* (Eph 5:32).
+
+The decisive text is General Audience of **September 5, 1979**:
+
+> **"The body has a 'spousal meaning.' This means that it is capable of expressing love in a manner worthy of the person... the person fulfills its meaning only through a sincere gift of self" (TOB 15:1).**
+
+And the follow-on formulation that anchors your tenet:
+
+> **"The body has a nuptial (or spousal) meaning — it is structured to signify, to effect, the gift of self" (TOB 15:4).**
+
+Here is the crucial logical move: for John Paul II, *only a person* can make a sincere gift of self (TOB 19:3). Because the human body alone can express this "in-carnate" self-gift, the body is naturally ordained to a spousal significance — a significance that ultimately overflows into the mystery of Christ and the Church. As he writes in *Letter to Families* §10:
+
+> **"The 'civilization of love'... is grounded in the 'civilization of the body,' in a correct understanding of the 'nuptial meaning of the body' (Letter to Families, 1994, §10).**
+
+**Original solitude as prototype:** In TOB 4–7, John Paul II reads Genesis 2:20–24 — the loneliness of Adam, the animals not being "a helper fit for him" (*ezer kenegdo*, a term used only of God in Hebrew Scripture) — as the primal experience of a person who "cannot find himself except through a sincere gift of self" (GS 24, *Gaudium et Spes*). Original solitude is not a defect but the precondition of the spousal: Adam must first be addressed by God, called out of solitude into a covenantal relationship, before he can name the woman as "bone of my bones" (Gen 2:23). This is why the anthropology precedes and grounds the theology of the cross.
+
+---
+
+### II. The Covenant with Israel as Matrimonial (Hosea, Jeremiah)
+
+This is where the Old Testament prophetic tradition becomes the Old Testament's own theology of the body. John Paul II follows the tradition (cf. St. Jerome, St. Bernard of Clairvaux) that the prophets deliberately took the role of the aggrieved husband to expose idolatry as *adultery* — sin as breach of covenant fidelity, not merely violation of rules.
+
+- **Hosea** — commanded by God to marry a prostitute (Gomer) and to name his children by her Not-Pitied / Not-My-People (Hos 1:2, 6, 9), enacts the covenant in flesh. When Hosea buys her back (Hos 3:1–2), the *body* of the prophet performs the redemption: **"Go again and love a woman whom her lover hates" — the price of redemption is paid in love, not merely in words.** John Paul II repeatedly cites this in his nuptial readings: idolatry is spiritual adultery (Hos 2:2, 5, 7; the "whore" imagery), and Yahweh's response is not annulment but *everlasting love* (Hos 2:19–20: **"I will betroth you to myself forever... in righteousness and justice, in love and compassion, I will betroth you to myself in faithfulness, and you shall know the Lord."**).
+
+- **Jeremiah 3:1, 13–14; Isaiah 54:5; Ezekiel 16; 23** — the prophetic indictment: Israel has played the harlot with "lovers" (idols, foreign alliances). Yet God recalls the nuptials in the wilderness (Jer 2:2–3: **"I remember the devotion of your youth, how you loved me as a bride, walking after me in a land not sown."**) and promises a *new and everlasting covenant* sealed not on tablets of stone but on the heart (Jer 31:31–34).
+
+John Paul II's contribution (TOB 35–36, Nov. 28 and Dec. 5, 1979; also his 1979–80 audiences on "the body as a sacrament") is to read these texts not as metaphor but as *an actual theology of the body*: Israel's circumcision of the heart (Deut 30:6; Col 2:11–12) is the circumcision done "by Christ, without hands" (Col 2:11) — a surgery on the *body of the Church*, which is Christ's body. The prophets' own married bodies become the "word of God that comes upon them" (Hos 1:1; Jer 1:4) — flesh signifying flesh, exactly as in the Incarnation.
+
+In the *General Catecheses* and the *Theology of the Body*, the Fall is therefore read as a *betrayal of the bride*: Genesis 3 is the first "adultery," the rupture of original friendship and original nakedness (Gen 2:25 — "they were both naked and not ashamed"), introducing shame, concealment, and the "body for concupiscence" rather than the body for gift (TOB 44–48, 52–54, Jan–Feb 1980). Redemption, correspondingly, is God re-entering the covenant as Bridegroom — first through the "protoevangelium" of Gen 3:15 (the woman's seed crushing the serpent's head), and definitively through the wedding at Cana (John 2:1–11), which John calls the "sign" inaugurating a new creation, and through the cross.
+
+---
+
+### III. Christ the Bridegroom: Ephesians 5:25–27 and the Headship of Love
+
+John Paul II's ecclesiology is irreducibly nuptial. He takes Ephesians 5:25 literally — **"Husbands, love your wives, just as Christ loved the Church and gave himself up for her, that he might sanctify her, having cleansed her by the bath of water, in order that he might present the Church to himself in splendor, her spouse"** — and then does something radical: he reads Ephesians 5:31–32 ("For this reason a man shall leave his father and mother and be joined to his wife, and the two shall become one flesh. This mystery is profound, but I am speaking about Christ and the Church") as the definitive hermeneutical key for the whole of Genesis 2.
+
+In *General Audience of Nov. 14, 1979* and throughout, John Paul II writes:
+
+> **"Christ is the Bridegroom of the Church... the Church is His Body, and the Eucharist is the 'sacrament of communion'... the spousal meaning of the human body reaches its fullness and its definitive revelation in the paschal mystery of the Lord" (TOB; cf. General Audience, Dec. 12, 1979).**
+
+His reading of the ransom saying — **Mark 10:45: "The Son of Man came not to be served but to serve, and to give his life as a ransom for many"** — is fused with the nuptial: Christ's "giving up himself" (*paradōsin*, the same verb as Eph 5:25) is the definitive act of the spousal body. On the cross, the Bridegroom is "stripped" (John 19:2; the crown of thorns as the counterfeit diadem; the "water and blood" of John 19:34 — the Fathers saw in these the sacraments of baptism and Eucharist, i.e., the birth of the Bride). John Paul II, following Irenaeus and St. Maximus the Confessor, insists the Incarnation itself is the *betrothal* of the human nature to the Word: the Son of God assumes a body *that can say "yes" with total self-gift* — and thus the human body becomes the "sign" of the covenant forever.
+
+**Key quotation for this section (TOB 32:1, from the audience of Nov. 21, 1979):**
+
+> **"The 'nuptial meaning' of the body... the body is called to signify... the mystery of the covenant... in the person, the body becomes a 'sacrament' — a sign and cause of grace."**
+
+---
+
+### IV. The Mass as Nuptial: The Wedding Feast of the Lamb (Rev 19:7–9) and the Canon of the Mass
+
+This is where your tenet reaches its most concrete, liturgical expression. John Paul II's *Mysterium Fidei* (1986, encyclical on the Eucharist) and the *General Catecheses* treat the Mass not merely as a sacrifice but as the *wedding banquet* — the messianic banquet of the Kingdom (Isa 25:6–9; Matt 22:2–14, the parable of the wedding feast; Rev 19:7–9, the marriage supper of the Lamb), and, crucially, as the moment in which the Church's "body offering" is accomplished.
+
+His teaching here:
+
+- At the Last Supper, Christ says **"This is my body... this is my blood"** (Matt 26:26–28; Luke 22:19–20). John Paul II comments that in giving His body "as food," Christ makes the Eucharist the *sacrament of love* in which the spousal meaning of the body is *consummated*: **"The Eucharist is the 'source and summit' (GS 11)... in the Eucharist, Christ becomes the 'food of pilgrimage'... the Bridegroom gives Himself to the Bride" (General Audience, cf. also Ecce Homo, 1978).**
+
+- Theology of the Body audiences treat the Mass as the *nuptial Mass* — the "Mystery of Faith" (*mysterium fidei*) in which the Church, the New Eve, is conceived and born. His meditation on Cana (John 2) as the "beginning of signs" connects the Eucharistic wine as the blood of the new covenant (Ex 24:8, at Sinai: **"Behold the blood of the covenant"**) with the nuptial: at Sinai, Israel says "all that the Lord has spoken we will do" (Ex 19:8) — the covenant is *wedding* language (Ex 19:4–6: **"you shall be to me a kingdom of priests and a holy nation"**; Hos 2:23–24 reversed).
+
+- **Revelation 21:2, 9; 22:17** — the New Jerusalem coming down "prepared as a bride adorned for her husband" — is the eschatological consummation. The Mass is the *foretaste* (earnest, *arrabōn*, 2 Cor 1:22; 5:5) of the wedding feast: in receiving Communion, the Bride receives the Bridegroom *in His nuptial body* and is transfigured into His likeness (4:3; the "transformation" into His image — 2 Cor 3:18).
+
+---
+
+### V. Marriage as Sacrament: Indissolubility and the "Primordial Sacrament"
+
+Your final point — that marriage, in this light, *is* a sacrament and therefore indissoluble — is drawn by John Paul II from three texts that he treats as a unified witness:
+
+1. **Genesis 2:24** — "the two shall become one flesh" (cited by Christ in Matt 19:4–6: **"What therefore God has joined together, let not man put asunder"**).
+2. **Ephesians 5:31–32** — Paul's explicit identification of this "one flesh" mystery with Christ and the Church.
+3. **Council of Trent / Catechism 1601** — the sacramental economy: marriage is elevated to a *sacrament* (the Church calls it "the primordial sacrament," *sacramentum primordiale* — a phrase John Paul II uses in his first general audience as pope, and in his 1981 apostolic exhortation *Familiaris Consortio* §48): **"Marriage... is a sacrament... a sign of the union of Christ with the Church."**
+
+The indissolubility argument runs as follows, and John Paul II makes it rigorously:
+
+- If the marriage between Christ and the Church is *absolutely indissoluble* — the Church can never be divorced from her Bridegroom (Isa 54:10: **"The mountains may depart... but my steadfast love shall not depart from you"**; Jer 3:12, 20: **"Return, faithless Israel... though I have divorced you"**, yet God returns — the covenant is *everlasting*, Hos 2:19–20) — then the *sacramentality* of Christian marriage requires that the marriage bond itself mirror this permanence.
+
+- **Matthew 19:3–9** — the debate on divorce. Christ's answer: **"Have you not read that he who created them from the beginning made them male and female, and said, 'For this cause a man shall leave his father and mother and shall be joined to his wife, and the two shall become one flesh'? So they are no longer two but one flesh. What therefore God has joined together, let not man put asunder."** John Paul II's reading: the "hardness of heart" (Mk 10:5) that permitted divorce was a concession (Mk 10:5, Mt 19:8), not a will; the *creatio* — "from the beginning" — is the normative ground of indissolubility, and the "one flesh" is the sign-sacrament that *cannot* be dissolved because Christ does not dissolve His union with the Church.
+
+- ***Familiaris Consortio* 29, 48; *Theology of the Body* TOB 68–70 (Feb. 20, 1980)** — the conjugal act as "a gift of self... a sign of the covenant" and the "sacrament" of the new covenant: **"The conjugal act... expresses the in-carnate meaning of the total self-gift... it is a 'sacrament' — the language of the body that speaks the language of the covenant" (cf. FC 11, 48).**
+
+---
+
+### VI. "The Mystery of the Body Finds Its Fulfillment in the Sacraminality of the Person"
+
+This phrase — often quoted in secondary literature as a *locus classicus* — captures the entire architecture of the theology. It appears in substance (if not in these exact words, which is typical of paraphrased John Paul II) in the TOB audiences and in *Letter to Families* §9–11, and its structure is:
+
+1. **The body has a spousal meaning** — its "nuptial" structure precedes and grounds every other meaning (TOB 15:1–4).
+2. **Original solitude** — the human person is created *for* God, "willed for his own sake" (GS 12; TOB 4–5), and cannot fulfill himself except through self-gift (GS 24).
+3. **The Fall** introduces shame, concupiscence, and the "body for exploitation" (TOB 44, 52; Gen 3:7, the fig-leaf apron).
+4. **The Incarnation** — the Word assumes a body *capable of the spousal gift*: "the Son of God became flesh... that the body might express the love of the Bridegroom" (TOB 32:1).
+5. **The Cross** — the definitive act of the "self-gifting body": **"He made Him who knew no sin to be sin for us" (2 Cor 5:21); "Christ also suffered once for sins, the righteous for the unrighteous, that He might bring us to God" (1 Pet 3:18).** The Baptism into His death is the "circumcision... of Christ" (Col 2:11–12) — the surgery on the body of the Bride.
+6. **The Resurrection and the Eucharist** — the new creation, the nuptial banquet, the "wedding garment" (Matt 22:11–12) of charity.
+7. **Marriage as the "primordial sacrament"** — the visible sign, in the body of the spouses, of this mystery: **"For this reason a man shall leave... the two shall become one flesh. This is a profound mystery — but I am speaking about Christ and the Church"** (Eph 5:31–32). The indissolubility is not a legalistic burden but the *ontological* consequence of the sacramental sign: the bond mirrors the irrevocable covenant (Hos 2:19–20; Isa 54:10; Jer 31:3, 31–34; Rev 19:7–9; 21:2, 9; 22:17).
+
+---
+
+### VII. Summary of the Ten Distinctives
+
+| Tenet                                                   | Key Text                           | John Paul II's Formulation                                                                                                     |
+|---------------------------------------------------------|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
+| Christ = Bridegroom; Church = Bride                     | Eph 5:25–27; Rev 19:7–9            | "The Church is the Bride... Christ loved the Church and gave Himself up for her" — the Eucharist is the nuptial feast          |
+| Covenant with Israel is matrimonial                     | Hos 1–3; Jer 2–3, 31               | Sin is adultery; the prophets' own bodies are the word of the covenant                                                         |
+| The Mass is nuptial                                     | Rev 19:7–9; John 2; Matt 26:26–28  | The Wedding Feast of the Lamb; the "sacrament of love"                                                                         |
+| Sacramentality of the body                              | TOB 15:1–4; GS 22; 2 Cor 5:21      | "The body has a spousal meaning... the person finds himself only through self-gift"                                            |
+| Marriage = primordial sacrament                         | Gen 2:24; Eph 5:31–32; FC 48       | "Marriage... a sign of the union of Christ with the Church" — indissoluble                                                     |
+| Original solitude                                       | Gen 2:20–24; TOB 4–5               | "man... cannot find himself except through a sincere gift of self" (GS 24)                                                     |
+| Original unity / nakedness                              | Gen 2:24–25                        | "body of my body" — the pre-lapsarian nudity with no shame (Gen 2:25)                                                          |
+| The Fall as betrayal                                    | Gen 3:6–7; TOB 44–48               | Sin as breach of the spousal covenant; shame, concealment                                                                      |
+| Redemption as nuptial renewal                           | Rom 5:5–8; 2 Cor 11:2; Rev 21:2, 9 | Christ "loved the Church and gave Himself up for her" — the Church as "chaste virgin" (2 Cor 11:2) presented to the Bridegroom |
+| Eschatological consummation                             | Rev 21:2, 9; 22:17                 | The New Jerusalem as Bride; the Lamb's wedding supper as the final reality to which all bodies are ordained                    |
+
+---
+
+**A final note on method.** The "nuptial interpretation" is not an allegory John Paul II imposes on Scripture from outside; it is the reading of the *sensus plenior* (fuller sense) that the Fathers (Irenaeus, Athanasius, Maximus, Bernard, John of the Cross) practiced, and which Vatican II *Gaudium et Spes* 22 and 48 opened: **"The mystery of the Incarnation... sheds a light on the mystery of the human body... Christ, the new Adam, in the revelation of the mystery of the Incarnation, has perfectly revealed the mystery of man"** (GS 22; cf. *Deus Caritas Est* 16, where Benedict XVI would later echo the same nuptial reading: **"Love... has the power to create... the Eucharist is the 'sacrament of love'"**). Your tenet, in John Paul II's hands, is therefore not a pious metaphor but a rigorous Christological, ecclesiological, and anthropological claim: *the human body is a nuptial reality because God is a Covenant-making God, and the end designed for it is the wedding feast of the Lamb.*
