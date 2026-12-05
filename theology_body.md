@@ -74,6 +74,8 @@
     - [5. On the Quotation You Cited](#5-on-the-quotation-you-cited)
     - [6. Summary](#6-summary)
 
+---
+
 The **Theology of the Body** is not a single document but a comprehensive body of teaching delivered by Pope John Paul II primarily in **129 General Audience catecheses** (September 5, 1979 – November 28, 1984), later expanded in his apostolic exhortation *Love and Responsibility* and encyclical *Letter to Families* (*Gratissimum quodam*, 1994). It is a unified vision of the human person, sexuality, love, and the body's place in God's plan of salvation.
 
 ## The Spousal Meaning of the Body
@@ -149,8 +151,6 @@ In his later writings and encyclicals (*Evangelium Vitae*, 1995; *Letter to Fami
 | Civilization of love        | A culture of life grounded in the body's truth    |
 
 ---
-
-If you'd like, I can pull the **full text of the 129 General Audiences** or provide a **deep-dive on any specific tenet** — for example, the "language of the body," the Pauline interpretation of marriage in Ephesians 5, or the relationship between the Theology of the Body and *Amoris Laetitia*.
 
 ## Deep Dive: The Spousal Meaning of the Body
 
@@ -245,8 +245,6 @@ I could not confirm the exact September 5, 1979 wording via the Vatican's offici
 
 John Paul II's "cycle of catecheses" on the Theology of the Body (delivered almost weekly from September 1979 to November 1984) is an extended exegetical meditation on Genesis 1–3 and the corresponding words of Christ. The three "states" you name are not three isolated ideas but one descent: God's original gift (solitude → unity → innocence) is traced, then its rupture (the Fall), then its recovery in redemption. Below is the structure of the teaching, with the primary texts.
 
----
-
 ### 1. Original Solitude — "It was not good that man should be alone" (Gen 2:18)
 
 **The Scripture.** In the second creation narrative, God forms the man, places him in the garden, and breathes life into him — yet declares: *"It is not good that the man should be alone; I will make him a helper suitable for him"* (Gen 2:18). Note the economy of the text: solitude is the only thing in the entire pre-fall narrative that God calls "not good." Everything else — garden, trees, animals — is blessed as "good."
@@ -259,8 +257,6 @@ John Paul II's "cycle of catecheses" on the Theology of the Body (delivered almo
 The concept includes both self-consciousness and self-determination: the fact that man is "alone" conceals an ontological structure — he is capable of saying "I," and therefore capable of saying "you," and therefore capable of a gift of self. Solitude is thus a **capacity for communion**, not a wound. It is the precondition of love, because love requires a free subject who can leave the "aloneness" of self and enter into communion.
 
 Crucially, the solitude here is *original*, not fallen. Adam does not sigh under it as a punishment; he names the animals — an act of self-knowledge — and in that naming discovers that "for man there was no helper suitable for him" (Gen 2:20). The "deep sleep" (*thlimmah*) that falls on Adam — which JP2 calls a mystery of "passage through death," prefiguring Christ's death on the Cross — is the moment the circle of solitude is broken when Adam awakens "male and female."
-
----
 
 ### 2. Original Unity — "The two shall become one flesh" (Gen 2:24)
 
@@ -278,8 +274,6 @@ This is the philosophical heart of your tenet. Several consequences follow:
 
 This is why the Pauline text in Ephesians 5:31–32 — "This is a profound mystery, but I refer to Christ and the Church" — is decisive for JP2: original unity is not finally a fact of biology; it is a **sacrament**, a natural sign ordained to a supernatural reality. The "one flesh" is a *mystery* (sacramentum) precisely because it points beyond itself.
 
----
-
 ### 3. Original Innocence — "They were both naked... and were not ashamed" (Gen 2:25)
 
 **The Scripture.** *"And they were both naked, the man and his wife, and were not ashamed"* (Gen 2:25). This verse is so enigmatic that JP2 returns to it explicitly on **2 January 1980**, in an audience titled "Creation as a Fundamental and Original Gift":
@@ -291,8 +285,6 @@ This is why the Pauline text in Ephesians 5:31–32 — "This is a profound myst
 1. **Self-gift is transparent.** There is no interior "hiddenness" between the spouses because there is no sin; the body is a pure "language" of self-donation. JP2 calls the pre-fall body a *language of the body* in which the person says "I" totally and without fear. Nakedness-without-shame is the corporeal expression of the communion of persons: nothing is withheld, nothing is covertly objectified.
 2. **The "I–thou" relation is intact.** Because the person is not grasping at being like God (Gen 3:5), the other is not a rival or an instrument. Nakedness before the other is safe. As JP2 puts it, "original innocence" is the "transparency of self-gift" — the body "signifies" the gift of self because it *is* a self given.
 3. **It reveals the original structure of the gift.** JP2 writes that the nakedness without shame shows that sex, before the Fall, is ordered to *unity* — to the "one flesh" — and only after the Fall does it become entangled with *concupiscence*, with the "sinful body," and with the fear of the other (Gen 3:7, "they knew that they were naked"). The fallen "shame" is not natural; it is the wound that introduced fear, objectification, and the "hiding" of the body (Gen 3:7–10).
-
----
 
 ### 4. The Arc: How the Three States Relate, and What the Fall Does
 
@@ -308,8 +300,6 @@ The three states are not parallel categories but a **movement**:
 
 **The Redemption (the "new creation")** does not abolish the body but *recreates* its meaning. Baptism, the Eucharist, and the vocation to married and consecrated life restore the "language of the body." Christ, the "new Adam," recapitulates solitude (agony in Gethsemane — "not my will but yours"), unity (the nuptial union with the Church, Eph 5:25, "Christ loved the Church and gave himself up for her"), and innocence (the Cross, where "they were both naked... and were not ashamed" is finally fulfilled in total, unashamed self-gift).
 
----
-
 ### 5. Key Synthesis
 
 - **Original solitude is prior** — substantially prior — to original unity: the "I" must exist before it can give itself. JP2, 7 Nov 1979: solitude "is substantially prior to the meaning of original unity."
@@ -324,8 +314,6 @@ If you'd like, I can go deeper on any one thread — e.g., the "language of the 
 
 This is arguably the philosophical crown of the entire Theology of the Body, and it is where John Paul II moves from exegesis to a genuine *anthropology*: he asks not merely *what* Genesis says about the body, but *how the body signifies*. The theme unfolds across the 1979–1980 audiences, and JP2 himself called the audiences of 10–24 October 1979 the "high point" of the whole catechesis — they contain the explicit definition of the "language of the body."
 
----
-
 ### 1. The Foundational Premise: The Body Is Not a Thing But a Sign
 
 The starting point is a rejection of the Greek split between *body* (matter, container, prison) and *soul* (meaning, spirit). For JP2, the person does not *have* a body; the person *is* a body. Therefore the body is never a neutral object that a soul uses — it is the **sacrament of the person**, the visible mode of an invisible reality. This yields the axiom that governs the whole catechesis:
@@ -334,8 +322,6 @@ The starting point is a rejection of the Greek split between *body* (matter, con
 > — *General Audience, 10 October 1979*
 
 The body's very existence is already *significant*. Before any act, before any word, the human body says something: "I am a person, made in the image of God, ordained to gift."
-
----
 
 ### 2. The Two Fundamental Dimensions of the Language
 
@@ -357,8 +343,6 @@ This is where the language of the body becomes a *moral* category. JP2 teaches t
 - When the interior self-gift matches the bodily sign, the language is **congruent** — it "says what is true."
 - When the body is used in a way that contradicts the interior gift (contraception, fornication, prostitution, pornography), the language becomes a **lie** — the body signifies "total self-gift" while the act actually withholds it. This is what JP2 calls the "truth bomb" of the language of the body: the body *always* testifies to the truth, even when we try to make it say something false.
 
----
-
 ### 3. The "Language of the Body" as Sacrament
 
 This is the decisive theological move. JP2 writes:
@@ -373,8 +357,6 @@ A sacrament, for JP2, is not merely a symbol but an *effective sign* — it does
 
 This is why JP2 insists that the language of the body cannot be reduced to biology or to emotion. It is a *sacramental* reality: the body "speaks" in the mode of God's own self-communication. The nuptial meaning of the body is a participation in the mystery of the covenant — "See, I bring you a kingdom as small as a mustard seed" is not the point, but the point is that the body is called to be a *visible word* of the invisible God.
 
----
-
 ### 4. The Fall and the Corruption of the Language
 
 The "language of the body" is not a static natural fact; it is a *language that can be lied*. This is where the Fall enters the anthropology. After the Fall (Gen 3:7), the language becomes **dishonest**:
@@ -385,8 +367,6 @@ The "language of the body" is not a static natural fact; it is a *language that 
 
 This is why the moral life, for JP2, is not a set of prohibitions but the *pedagogy of truthfulness* — the process by which the language of the body is healed and restored to its original congruence. Every act of chastity, purity, and conjugal fidelity is a re-learning of the mother tongue of the body.
 
----
-
 ### 5. The Redemption: Recovery of the Language
 
 The Incarnation, Passion, Resurrection, and the gift of the Holy Spirit do not abolish the body but *redeem the language*. Christ, the "new Adam," speaks the language of the body perfectly — his entire earthly life is a continuous "Yes" of self-gift, culminating in the Cross, where the body is finally pure, transparent, unashamed self-communication. The Church is the "Body of Christ" (Col 1:24) in which the language of the body is restored:
@@ -396,8 +376,6 @@ The Incarnation, Passion, Resurrection, and the gift of the Holy Spirit do not a
 
 The vocation of every Christian — married, celibate, or consecrated — is to become a *living language of the body*: to speak, with one's own body, the mystery of the covenant. This is why JP2 addresses married and consecrated persons together in the same catechesis: the language of the body is not the property of marriage alone, but of the whole People of God, called to be "a covenant of salvation" (Mal 2:14).
 
----
-
 ### 6. Key Synthesis
 
 | Dimension                                  | What it is                                      | How it can be corrupted                     | How it is redeemed                      |
@@ -405,8 +383,6 @@ The vocation of every Christian — married, celibate, or consecrated — is to 
 | **Signification** (masculinity/femininity) | The body as a sign of the person                | Objectification, pornography, contraception | Chastity, purity, the "nuptial meaning" |
 | **Congruence** (truth of the language)     | The match between bodily sign and interior gift | Lies of the body, concupiscence             | Moral formation, the sacraments         |
 | **Sacramentality** (effective sign)        | The body that signifies *and effects* communion | Reduction to biology or mere emotion        | The Eucharist, the Cross, the Church    |
-
----
 
 ### 7. Where This Leads
 
@@ -499,8 +475,6 @@ Would you like me to pull the full original-language (Italian/Latin) citations w
 
 This tenet is the hermeneutical key of the entire corpus — the General Catecheses (delivered almost weekly, June 5, 1979 to November 27, 1984), the *Theology of the Body* as Christopher West and others compiled them, the *Letter to Families* (1994), and the 1981 *Familiaris Consortio*. John Paul II's claim is not that marriage is *like* a marriage with God, but that the human body is *by its very structure* a nuptial reality: it is made to express what only a total, free, self-giving love can express, and history itself is one long marriage contract between God and His people, culminating in the bridegroom of Calvary.
 
----
-
 ### I. The Foundation: The Spousal Meaning of the Body (TOB 15, Sept. 5, 1979)
 
 Everything begins with the anthropological assertion that the body is not a container but a language. John Paul II grounds this in Genesis 2:24–25 and Paul's citation of it in Ephesians 5:31–32, which Paul calls *"this mystery is profound — but I am speaking about Christ and the Church"* (Eph 5:32).
@@ -519,8 +493,6 @@ Here is the crucial logical move: for John Paul II, *only a person* can make a s
 
 **Original solitude as prototype:** In TOB 4–7, John Paul II reads Genesis 2:20–24 — the loneliness of Adam, the animals not being "a helper fit for him" (*ezer kenegdo*, a term used only of God in Hebrew Scripture) — as the primal experience of a person who "cannot find himself except through a sincere gift of self" (GS 24, *Gaudium et Spes*). Original solitude is not a defect but the precondition of the spousal: Adam must first be addressed by God, called out of solitude into a covenantal relationship, before he can name the woman as "bone of my bones" (Gen 2:23). This is why the anthropology precedes and grounds the theology of the cross.
 
----
-
 ### II. The Covenant with Israel as Matrimonial (Hosea, Jeremiah)
 
 This is where the Old Testament prophetic tradition becomes the Old Testament's own theology of the body. John Paul II follows the tradition (cf. St. Jerome, St. Bernard of Clairvaux) that the prophets deliberately took the role of the aggrieved husband to expose idolatry as *adultery* — sin as breach of covenant fidelity, not merely violation of rules.
@@ -532,8 +504,6 @@ This is where the Old Testament prophetic tradition becomes the Old Testament's 
 John Paul II's contribution (TOB 35–36, Nov. 28 and Dec. 5, 1979; also his 1979–80 audiences on "the body as a sacrament") is to read these texts not as metaphor but as *an actual theology of the body*: Israel's circumcision of the heart (Deut 30:6; Col 2:11–12) is the circumcision done "by Christ, without hands" (Col 2:11) — a surgery on the *body of the Church*, which is Christ's body. The prophets' own married bodies become the "word of God that comes upon them" (Hos 1:1; Jer 1:4) — flesh signifying flesh, exactly as in the Incarnation.
 
 In the *General Catecheses* and the *Theology of the Body*, the Fall is therefore read as a *betrayal of the bride*: Genesis 3 is the first "adultery," the rupture of original friendship and original nakedness (Gen 2:25 — "they were both naked and not ashamed"), introducing shame, concealment, and the "body for concupiscence" rather than the body for gift (TOB 44–48, 52–54, Jan–Feb 1980). Redemption, correspondingly, is God re-entering the covenant as Bridegroom — first through the "protoevangelium" of Gen 3:15 (the woman's seed crushing the serpent's head), and definitively through the wedding at Cana (John 2:1–11), which John calls the "sign" inaugurating a new creation, and through the cross.
-
----
 
 ### III. Christ the Bridegroom: Ephesians 5:25–27 and the Headship of Love
 
@@ -549,8 +519,6 @@ His reading of the ransom saying — **Mark 10:45: "The Son of Man came not to b
 
 > **"The 'nuptial meaning' of the body... the body is called to signify... the mystery of the covenant... in the person, the body becomes a 'sacrament' — a sign and cause of grace."**
 
----
-
 ### IV. The Mass as Nuptial: The Wedding Feast of the Lamb (Rev 19:7–9) and the Canon of the Mass
 
 This is where your tenet reaches its most concrete, liturgical expression. John Paul II's *Mysterium Fidei* (1986, encyclical on the Eucharist) and the *General Catecheses* treat the Mass not merely as a sacrifice but as the *wedding banquet* — the messianic banquet of the Kingdom (Isa 25:6–9; Matt 22:2–14, the parable of the wedding feast; Rev 19:7–9, the marriage supper of the Lamb), and, crucially, as the moment in which the Church's "body offering" is accomplished.
@@ -562,8 +530,6 @@ His teaching here:
 - Theology of the Body audiences treat the Mass as the *nuptial Mass* — the "Mystery of Faith" (*mysterium fidei*) in which the Church, the New Eve, is conceived and born. His meditation on Cana (John 2) as the "beginning of signs" connects the Eucharistic wine as the blood of the new covenant (Ex 24:8, at Sinai: **"Behold the blood of the covenant"**) with the nuptial: at Sinai, Israel says "all that the Lord has spoken we will do" (Ex 19:8) — the covenant is *wedding* language (Ex 19:4–6: **"you shall be to me a kingdom of priests and a holy nation"**; Hos 2:23–24 reversed).
 
 - **Revelation 21:2, 9; 22:17** — the New Jerusalem coming down "prepared as a bride adorned for her husband" — is the eschatological consummation. The Mass is the *foretaste* (earnest, *arrabōn*, 2 Cor 1:22; 5:5) of the wedding feast: in receiving Communion, the Bride receives the Bridegroom *in His nuptial body* and is transfigured into His likeness (4:3; the "transformation" into His image — 2 Cor 3:18).
-
----
 
 ### V. Marriage as Sacrament: Indissolubility and the "Primordial Sacrament"
 
@@ -581,8 +547,6 @@ The indissolubility argument runs as follows, and John Paul II makes it rigorous
 
 - ***Familiaris Consortio* 29, 48; *Theology of the Body* TOB 68–70 (Feb. 20, 1980)** — the conjugal act as "a gift of self... a sign of the covenant" and the "sacrament" of the new covenant: **"The conjugal act... expresses the in-carnate meaning of the total self-gift... it is a 'sacrament' — the language of the body that speaks the language of the covenant" (cf. FC 11, 48).**
 
----
-
 ### VI. "The Mystery of the Body Finds Its Fulfillment in the Sacraminality of the Person"
 
 This phrase — often quoted in secondary literature as a *locus classicus* — captures the entire architecture of the theology. It appears in substance (if not in these exact words, which is typical of paraphrased John Paul II) in the TOB audiences and in *Letter to Families* §9–11, and its structure is:
@@ -594,8 +558,6 @@ This phrase — often quoted in secondary literature as a *locus classicus* — 
 5. **The Cross** — the definitive act of the "self-gifting body": **"He made Him who knew no sin to be sin for us" (2 Cor 5:21); "Christ also suffered once for sins, the righteous for the unrighteous, that He might bring us to God" (1 Pet 3:18).** The Baptism into His death is the "circumcision... of Christ" (Col 2:11–12) — the surgery on the body of the Bride.
 6. **The Resurrection and the Eucharist** — the new creation, the nuptial banquet, the "wedding garment" (Matt 22:11–12) of charity.
 7. **Marriage as the "primordial sacrament"** — the visible sign, in the body of the spouses, of this mystery: **"For this reason a man shall leave... the two shall become one flesh. This is a profound mystery — but I am speaking about Christ and the Church"** (Eph 5:31–32). The indissolubility is not a legalistic burden but the *ontological* consequence of the sacramental sign: the bond mirrors the irrevocable covenant (Hos 2:19–20; Isa 54:10; Jer 31:3, 31–34; Rev 19:7–9; 21:2, 9; 22:17).
-
----
 
 ### VII. Summary of the Ten Distinctives
 
@@ -612,15 +574,11 @@ This phrase — often quoted in secondary literature as a *locus classicus* — 
 | Redemption as nuptial renewal                           | Rom 5:5–8; 2 Cor 11:2; Rev 21:2, 9 | Christ "loved the Church and gave Himself up for her" — the Church as "chaste virgin" (2 Cor 11:2) presented to the Bridegroom |
 | Eschatological consummation                             | Rev 21:2, 9; 22:17                 | The New Jerusalem as Bride; the Lamb's wedding supper as the final reality to which all bodies are ordained                    |
 
----
-
 **A final note on method.** The "nuptial interpretation" is not an allegory John Paul II imposes on Scripture from outside; it is the reading of the *sensus plenior* (fuller sense) that the Fathers (Irenaeus, Athanasius, Maximus, Bernard, John of the Cross) practiced, and which Vatican II *Gaudium et Spes* 22 and 48 opened: **"The mystery of the Incarnation... sheds a light on the mystery of the human body... Christ, the new Adam, in the revelation of the mystery of the Incarnation, has perfectly revealed the mystery of man"** (GS 22; cf. *Deus Caritas Est* 16, where Benedict XVI would later echo the same nuptial reading: **"Love... has the power to create... the Eucharist is the 'sacrament of love'"**). Your tenet, in John Paul II's hands, is therefore not a pious metaphor but a rigorous Christological, ecclesiological, and anthropological claim: *the human body is a nuptial reality because God is a Covenant-making God, and the end designed for it is the wedding feast of the Lamb.*
 
 ## Deep Dive: "Being" vs. "Using" the Body
 
 This tenet is arguably the ethical heart of the entire *Theology of the Body* (TOB). Everything else — the nuptial meaning of the body, the indissolubility of marriage, openness to life — flows from it. Here is a systematic breakdown.
-
----
 
 ### 1. The Anthropological Root: *Love must be either the gift of self or it will not exist at all*
 
@@ -642,8 +600,6 @@ And the decisive formulation:
 
 **The ontological asymmetry:** things may be *used*; persons may only be *loved* — and even "loved" here means received as gift. To "use" a person is a contradiction in terms, because the person is a subject who *cannot be made an object without destroying the very reality of personhood* — which is precisely why contraception, prostitution, and divorce are not "rules imposed on bodies" but violations of the person's being.
 
----
-
 ### 2. Original Justice and the断裂: "Using" as the Fruit of the *exinanitio*
 
 In the TOB schema, "using" the body is not the original datum — it is the phenomenon of *alienation* (TOB's term for the post-Fall condition, General Audience 6 June 1984):
@@ -652,8 +608,6 @@ In the TOB schema, "using" the body is not the original datum — it is the phen
 - **After the fall:** shame enters; "man is no longer able to accept his body as a gift"; the body becomes for me an *object* — "the other becomes a 'tool' for my gratification" (TOB 45, audience on the "grave danger of subjectivism").
 
 Alienation is precisely the inversion of *being* into *using*: I escape my body by possessing it, and in possessing it I lose it. This is why JPII insists that the Fall did not corrupt the *body* (Manichaeism is excluded) but corrupted the *relationship* the body is meant to express — hence redemption includes the body (Resurrection, bodily sacramentality), and moral law is the *pedagogy of re-learning to live the body*.
-
----
 
 ### 3. The "Language of the Body": Why *Being* Is Communicative
 
@@ -667,8 +621,6 @@ And the classic formulation:
 
 This is why JPII can speak of the **"contraceptive mentality"** — a phrase that recurs in his audiences — as more than a set of discrete sins. It is a *whole habitus* of interpreting the body in which the act lies: the body *says* "I give you all of myself" while in fact withholding the gift of self (fertility, totality), thereby speaking a lie in the language of the body. Paulus VI's *Humanae vitae* 17 supplies the categories: the act must be inseparable from the two meanings — **"unitive" and "procreative"** — which "cannot be separated without affecting the morality of human generation or the dignity of marriage."
 
----
-
 ### 4. The Communal Key: "The Sphere of Communion"
 
 Your cited principle — *the body can only be truly understood "in the sphere of communion," in the unity of a community of persons* — is the antidote to the subjectivism that generates "using." Wojtyła's whole method, inherited from phenomenology (Scheler, Stein, Reinach) and purified by Thomistic personalism, is that **the person is the person "in relations"** (*nobody is a person an island*):
@@ -678,8 +630,6 @@ Your cited principle — *the body can only be truly understood "in the sphere o
 - The ecclesial analogy seals it: as Christ's body is the Church, so the bodily gift is *never private*. "It is through the body that... the Church is built up" (TOB audiences on St. Paul, 1 Cor 6:15-17: "shall I take the members of Christ and make them members of a harlot? God forbid").
 
 This is why contraception is not arbitrary: it severs the "sphere of communion" *within* the act itself — the spouses commune in a gesture that withholds the very total gift the gesture signifies.
-
----
 
 ### 5. The Christological Fulcrum: Redemption of "Using" into "Being"
 
@@ -692,8 +642,6 @@ And the definitive statement of the tenet, from the Cross: Christ "redeemed the 
 The practical upshot for moral life, from *Love and Responsibility*:
 
 > "**Sexual impulse, in order to be worthy of the name of love, must serve love — that is, must be directed toward the real good of the personal being of the other person... the spouses do not 'use' each other, they do not treat each other as objects of pleasure, but they give themselves to each other**" (*LR*, ch. 11-12).
-
----
 
 ### 6. Why This Undergirds the Defense of the Moral Magisterium
 
@@ -710,8 +658,6 @@ The synthesis appears in his final great encyclical-formatted document on the bo
 
 > **"Love... is the only situation in which really does not appear the subject who uses or exploits, and who treats as a mere means for his own gratification, but the subject who discovers in this other person... the inestimable value of the person from which there arise the demands and duties of love"** (*LR*, ch. 12).
 
----
-
 ### Summary of the Deep Dive
 
 1. **Metaphysics first:** persons are not things; "use" is the category of *things*, "gift" the category of *persons*. To use the body is to deny the person's superessential dignity; to *be* the body is to live the *donum superadditum* — the self-possession that only self-gift achieves.
@@ -724,9 +670,7 @@ The whole tenet thus resolves into the single Pauline sentence John Paul II plac
 
 ## Deep Dive: Celibacy and the Eschatological Dimension
 
-This tenet is one of the most consequential and most misunderstood points in the whole Theology of the Body. John Paul II's claim is not that celibacy is *better* than marriage in a crude, dualistic sense, but that **both states of life are "signs" that deprecate themselves in favor of a final reality: total espousal to God.** Neither marriage nor celibacy is the终 terminus; Christ is. Here is the deep dive.
-
----
+This tenet is one of the most consequential and most misunderstood points in the whole Theology of the Body. John Paul II's claim is not that celibacy is *better* than marriage in a crude, dualistic sense, but that **both states of life are "signs" that deprecate themselves in favor of a final reality: total espousal to God.** Neither marriage nor celibacy is the terminus; Christ is. Here is the deep dive.
 
 ### 1. The Scriptural Foundation
 
@@ -738,8 +682,6 @@ This tenet is one of the most consequential and most misunderstood points in the
 - **Revelation 21:2, 9; 22:17** — The New Jerusalem *"prepared as a bride adorned for her husband,"* and the Lamb's bride.
 
 Note carefully what Jesus says in Matthew 19:12: celibacy exists *"for the sake of the kingdom of heaven"* (τὴν βασιλείαν τῶν οὐρανῶν). It is **not valued as a contempt of the body but as a sign pointing to the Kingdom** — the reality toward which all bodily existence tends.
-
----
 
 ### 2. John Paul II's Core Move in the TOB: The Body "Speaks" Its Own Language
 
@@ -757,8 +699,6 @@ He writes explicitly that spouse and children are a **way**, not the终 point:
 
 This is the linchpin: **if the spouse were made the ultimate end, marriage becomes an idol** — an "absolute" that dethrones God. The commandment "Thou shalt have no other gods before me" (Exodus 20:3) governs even marital love.
 
----
-
 ### 3. Celibacy as the "Eschatological Sign" in the TOB Catecheses
 
 In the catecheses on Matthew 19 and the "calling" catecheses, John Paul develops the point that virginity/celibacy *for the kingdom* makes visible what the resurrection will fully reveal:
@@ -768,8 +708,6 @@ In the catecheses on Matthew 19 and the "calling" catecheses, John Paul develops
 - **It is not a devaluation but a "more radical" sign-value.** In the TOB General Audience of 28 October 1981 and following, he insists that the call to virginity is a *grace* (1 Corinthians 7:7: *"I would like everyone to be as I am"*), never a claim of superiority. He is emphatic: "A Christian vocation can never mean despising marriage or sexuality." Celibacy "can be practiced only in love and out of love."
 
 - **The "spousal meaning of the body" reaches its absolute form in Christ.** Celibacy for the kingdom is the body "speaking" that its ultimate spouse is God himself — the meaning that marriage only *foreshadows*. In *Redemptor Hominis* he grounds this anthropologically: **"Man cannot live by bread alone,"** and the body is *"destined for the Holy Spirit"* (cf. 1 Corinthians 6:15–17: *"your bodies are members of Christ"*).
-
----
 
 ### 4. The Crucial Symmetry: Marriage Is *Also* an Eschatological Sign
 
@@ -783,8 +721,6 @@ This is where the tenet must be handled with precision — John Paul does **not*
 
 - **The Celibate makes explicit what marriage makes implicit.** Both are "signs of the world to come" (cf. CCC 1618, 2080, which John Paul's catechesis undergirds). The difference is not ontological dignity but **the sign's clarity of reference**: the celibate signs the *final* espousal directly; the married couple signs it *through the veil of the flesh*.
 
----
-
 ### 5. The "Eschatological Dimension" Properly Understood
 
 John Paul's eschatology here is not Platonist escape but **the "already/not yet"** structure of the Incarnation:
@@ -796,8 +732,6 @@ John Paul's eschatology here is not Platonist escape but **the "already/not yet"
 
 **The decisive quote from the Catecheses** (General Audience, 1980 cycle on virginity): Celibacy "for the sake of the kingdom" is an "eschatological sign" — it manifests "the new creation" and makes present the "resurrection life" within historical time. The Celibate's body becomes a "hermeneutic" (interpretation) of the fact that **man's final end is God alone**, and that every creaturely good — including marriage — is ordered to that end (*Romans 11:36: "Of him and through him and in him are all things; to him be glory forever"*).
 
----
-
 ### 6. What the Tenet Protects Against (Its Negative Function)
 
 John Paul's emphasis serves three corrective purposes:
@@ -807,8 +741,6 @@ John Paul's emphasis serves three corrective purposes:
 | **Marital idolatry / eroticism** — making the spouse the ultimate end   | The spouse is "a way," never the final term; "Thou shalt not have strange gods" applies to marriage        |
 | **Dualism / Gnosticism** — treating the body as evil, celery as "purer" | Celibacy "can be practiced only in love"; the body is "good," and the Celibate honors marriage by his sign |
 | **Pelagianism / triumphalism** — thinking either state saves by itself  | Both are *graces* and *signs*; both point beyond themselves to the final union with God                    |
-
----
 
 ### 7. Synthesis: Both Roads, One Destination
 
