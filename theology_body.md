@@ -57,6 +57,15 @@
     - [5. The Christological Fulcrum: Redemption of "Using" into "Being"](#5-the-christological-fulcrum-redemption-of-using-into-being)
     - [6. Why This Undergirds the Defense of the Moral Magisterium](#6-why-this-undergirds-the-defense-of-the-moral-magisterium)
     - [Summary of the Deep Dive](#summary-of-the-deep-dive)
+  - [Celibacy and the Eschatological Dimension in John Paul II's Theology of the Body](#celibacy-and-the-eschatological-dimension-in-john-paul-iis-theology-of-the-body)
+    - [1. The Scriptural Foundation](#1-the-scriptural-foundation)
+    - [2. John Paul II's Core Move in the TOB: The Body "Speaks" Its Own Language](#2-john-paul-iis-core-move-in-the-tob-the-body-speaks-its-own-language)
+      - [The key text: *Love and Responsibility*](#the-key-text-love-and-responsibility)
+    - [3. Celibacy as the "Eschatological Sign" in the TOB Catecheses](#3-celibacy-as-the-eschatological-sign-in-the-tob-catecheses)
+    - [4. The Crucial Symmetry: Marriage Is *Also* an Eschatological Sign](#4-the-crucial-symmetry-marriage-is-also-an-eschatological-sign)
+    - [5. The "Eschatological Dimension" Properly Understood](#5-the-eschatological-dimension-properly-understood)
+    - [6. What the Tenet Protects Against (Its Negative Function)](#6-what-the-tenet-protects-against-its-negative-function)
+    - [7. Synthesis: Both Roads, One Destination](#7-synthesis-both-roads-one-destination)
 
 The **Theology of the Body** is not a single document but a comprehensive body of teaching delivered by Pope John Paul II primarily in **129 General Audience catecheses** (September 5, 1979 – November 28, 1984), later expanded in his apostolic exhortation *Love and Responsibility* and encyclical *Letter to Families* (*Gratissimum quodam*, 1994). It is a unified vision of the human person, sexuality, love, and the body's place in God's plan of salvation.
 
@@ -705,3 +714,103 @@ The synthesis appears in his final great encyclical-formatted document on the bo
 5. **Christ crucified and resurrected** is the proof that the body, far from being a prison to be used or escaped, is the original sacrament of salvation — "the body... is destined for resurrection" (TOB, audience of 25 July 1984).
 
 The whole tenet thus resolves into the single Pauline sentence John Paul II placed at the center of his anthropology: **"You are not your own; you were bought at a price. Therefore glorify God in your body" (1 Cor 6:19-20)** — being *for* the other, never using the other, because the body was redeemed precisely to *be a gift*.
+
+## Celibacy and the Eschatological Dimension in John Paul II's Theology of the Body
+
+This tenet is one of the most consequential and most misunderstood points in the whole Theology of the Body. John Paul II's claim is not that celibacy is *better* than marriage in a crude, dualistic sense, but that **both states of life are "signs" that deprecate themselves in favor of a final reality: total espousal to God.** Neither marriage nor celibacy is the终 terminus; Christ is. Here is the deep dive.
+
+---
+
+### 1. The Scriptural Foundation
+
+**The texts in question:**
+
+- **Matthew 19:10–12** — The disciples say, "If such is the relationship of a man to a woman, it is not good to marry." Jesus replies: *"All men cannot receive this saying, but those to whom it is given. For there are eunuchs who have been so from birth, and there are eunuchs who have been made eunuchs by men, and there are eunuchs who have made themselves eunuchs for the sake of the kingdom of heaven. He who is able to receive this, let him receive it."*
+- **Matthew 22:23–30** (parallel in Mark 12:18–27 and Luke 20:27–40) — Regarding the resurrection: *"For in the resurrection they neither marry nor are given in marriage, but are as angels of God in heaven."*
+- **1 Corinthians 7:29–34** — Paul's eschatological urgency: *"The time is short... those who have wives should be as if they had none... for the form of this world passes away."*
+- **Revelation 21:2, 9; 22:17** — The New Jerusalem *"prepared as a bride adorned for her husband,"* and the Lamb's bride.
+
+Note carefully what Jesus says in Matthew 19:12: celibacy exists *"for the sake of the kingdom of heaven"* (τὴν βασιλείαν τῶν οὐρανῶν). It is **not valued as a contempt of the body but as a sign pointing to the Kingdom** — the reality toward which all bodily existence tends.
+
+---
+
+### 2. John Paul II's Core Move in the TOB: The Body "Speaks" Its Own Language
+
+The TOB General Catecheses (1979–1984) begin from Genesis: *"Therefore a man shall leave his father and his mother and cling to his wife, and they shall become one flesh"* (Genesis 2:24). John Paul reads the "language of the body" as **self-expression that is simultaneously self-gift** — the body "says" the spousal meaning of the person. But crucially, he insists this spousal structure is *analogical*, not final.
+
+#### The key text: *Love and Responsibility*
+
+The seed of the whole eschatological tenet is found earlier, in his philosophical work:
+
+> "A person cannot become the ultimate end... Man can find true fulfillment only in the self-gift donation of self... yet 'the neighbor'... insofar as he leads to God."
+
+He writes explicitly that spouse and children are a **way**, not the终 point:
+
+> "Marriage... cannot become the final term, the ultimate goal. The commandment 'Thou shalt not commit adultery'... the spouse and children are not the ultimate end... but a way, a pathway leading to the Father of lights."
+
+This is the linchpin: **if the spouse were made the ultimate end, marriage becomes an idol** — an "absolute" that dethrones God. The commandment "Thou shalt have no other gods before me" (Exodus 20:3) governs even marital love.
+
+---
+
+### 3. Celibacy as the "Eschatological Sign" in the TOB Catecheses
+
+In the catecheses on Matthew 19 and the "calling" catecheses, John Paul develops the point that virginity/celibacy *for the kingdom* makes visible what the resurrection will fully reveal:
+
+- **Celibacy is a sign of the resurrection state.** Because Christ says that in the resurrection "they neither marry nor are given in marriage," the celibate who refrains *for the sake of the kingdom* bodily proclaims that **the final word is not the spousal union of man and woman but the espousal of the Church to the Lamb.** The Celibate "lives" Matthew 22:30 before death.
+
+- **It is not a devaluation but a "more radical" sign-value.** In the TOB General Audience of 28 October 1981 and following, he insists that the call to virginity is a *grace* (1 Corinthians 7:7: *"I would like everyone to be as I am"*), never a claim of superiority. He is emphatic: "A Christian vocation can never mean despising marriage or sexuality." Celibacy "can be practiced only in love and out of love."
+
+- **The "spousal meaning of the body" reaches its absolute form in Christ.** Celibacy for the kingdom is the body "speaking" that its ultimate spouse is God himself — the meaning that marriage only *foreshadows*. In *Redemptor Hominis* he grounds this anthropologically: **"Man cannot live by bread alone,"** and the body is *"destined for the Holy Spirit"* (cf. 1 Corinthians 6:15–17: *"your bodies are members of Christ"*).
+
+---
+
+### 4. The Crucial Symmetry: Marriage Is *Also* an Eschatological Sign
+
+This is where the tenet must be handled with precision — John Paul does **not** set up a hierarchy of "spiritual celibacy vs. earthly marriage." He sets up a hierarchy of *both* pointing beyond themselves:
+
+> "Marriage... is both good in itself and worthy of honor" (*Gaudium et Spes* 48, which he quotes and builds upon): "This bond of marital love is exalted in the resurrection: 'They neither marry nor are given in marriage,' but marriage 'will be fulfilled in the heavenly kingdom.'"
+
+- **Marriage is a sacrament (mysterion) — i.e., a sign.** Ephesians 5:32 says the marital mystery "refers to Christ and the Church." John Paul's TOB repeatedly says the marital act, in its "language of the body," **signifies the total, faithful, fruitfulness-giving self-gift that finds its source and goal in Christ's spousal sacrifice.**
+
+- **Therefore marriage itself is eschatological:** it teaches the believer that bodily self-gift is real, but the *fullness* it signifies is the union with God. In *Theology of the Body* he says the marital community "opens onto" the Kingdom: the couple's "one flesh" is a "sign" (sacramentum) that deprecates itself — it is never self-explanatory.
+
+- **The Celibate makes explicit what marriage makes implicit.** Both are "signs of the world to come" (cf. CCC 1618, 2080, which John Paul's catechesis undergirds). The difference is not ontological dignity but **the sign's clarity of reference**: the celibate signs the *final* espousal directly; the married couple signs it *through the veil of the flesh*.
+
+---
+
+### 5. The "Eschatological Dimension" Properly Understood
+
+John Paul's eschatology here is not Platonist escape but **the "already/not yet"** structure of the Incarnation:
+
+1. **Creation**: The body's "spousal meaning" is planted by the Creator — "It is not good for man to be alone" (Genesis 2:18). The body is "good" but *not终*.
+2. **Fall**: The "language of the body" becomes "the language of concealment" — the body is used rather than loved; marriage becomes "a source of anxiety" (cf. Genesis 3:16).
+3. **Redemption**: Christ "recapitulates" the body's language (Ephesians 1:10: *"to unite all things in Christ"*). The resurrection does not abolish the body but **transfigures its sign-function**: Matthew 22:30 does not say marriage is evil; it says the *sign-type* gives way to the *Signified*.
+4. **Consummation**: "Blessed are those who are called to the marriage supper of the Lamb" (Revelation 19:9). Celibacy *pre-signifies* this supper; marriage *pre-signifies* it too, but through the economy of flesh and blood.
+
+**The decisive quote from the Catecheses** (General Audience, 1980 cycle on virginity): Celibacy "for the sake of the kingdom" is an "eschatological sign" — it manifests "the new creation" and makes present the "resurrection life" within historical time. The Celibate's body becomes a "hermeneutic" (interpretation) of the fact that **man's final end is God alone**, and that every creaturely good — including marriage — is ordered to that end (*Romans 11:36: "Of him and through him and in him are all things; to him be glory forever"*).
+
+---
+
+### 6. What the Tenet Protects Against (Its Negative Function)
+
+John Paul's emphasis serves three corrective purposes:
+
+| Error                                                                   | Correction via the Eschatological Tenet                                                                    |
+|-------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
+| **Marital idolatry / eroticism** — making the spouse the ultimate end   | The spouse is "a way," never the final term; "Thou shalt not have strange gods" applies to marriage        |
+| **Dualism / Gnosticism** — treating the body as evil, celery as "purer" | Celibacy "can be practiced only in love"; the body is "good," and the Celibate honors marriage by his sign |
+| **Pelagianism / triumphalism** — thinking either state saves by itself  | Both are *graces* and *signs*; both point beyond themselves to the final union with God                    |
+
+---
+
+### 7. Synthesis: Both Roads, One Destination
+
+John Paul's mature formulation, harmonizing TOB, *Pastores Dabo Vobis* (1992, nn. 15–16 on priestly celibacy as "a sign and reminder of that 'age to come'"), and his Catecheses, is this:
+
+> **Marriage and celibacy are not rival goods but two "languages of the body" that both translate the same mystery: that the human person is created for total self-gift, and that this self-gift finds its absolute in God's own self-communication.**
+
+- **Celibacy** says with maximum clarity: *the final spouse is the Lord.* It is the "sign of the world to come" in the strictest sense — it embodies Matthew 22:30 now.
+- **Marriage** says with equal necessity: *self-gift is real, embodied, and life-giving.* It is the "sacrament" of Christ and the Church (Ephesians 5:25), and it too "will be fulfilled in the heavenly kingdom" (GS 48).
+- **Both** say together: *"They neither marry nor are given in marriage"* — not because love is abolished, but because love has reached **its final terminus: the marriage supper of the Lamb.**
+
+This is why John Paul refuses to rank the states of life as "purer/impure" but as "different sign-values of the same eschatological truth." Celibacy does not idealize marriage by escaping it; it idealizes *both* by showing that **neither is the终 end — Christ is.** And in that sense, every vocation, married or celibate, is called to become what Paul calls "a living sacrifice... your reasonable spiritual worship" (Romans 12:1), and what the TOB calls the "language of the body" spoken finally into the silence of the Beatific Vision.
