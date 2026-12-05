@@ -23,6 +23,12 @@
     - [3. Original Innocence — "They were both naked... and were not ashamed" (Gen 2:25)](#3-original-innocence--they-were-both-naked-and-were-not-ashamed-gen-225)
     - [4. The Arc: How the Three States Relate, and What the Fall Does](#4-the-arc-how-the-three-states-relate-and-what-the-fall-does)
     - [5. Key Synthesis](#5-key-synthesis)
+      - [The “Gift of Self” vs. the “Use of the Body” — Audiences of 17 and 31 October 1979](#the-gift-of-self-vs-the-use-of-the-body--audiences-of-17-and-31-october-1979)
+        - [1. The 17 October 1979 Audience: Unity as Mutual Donation, Not Mutual Possession](#1-the-17-october-1979-audience-unity-as-mutual-donation-not-mutual-possession)
+        - [2. The 31 October 1979 Audience: St. Paul’s “Explosive” Text — 1 Corinthians 7:4](#2-the-31-october-1979-audience-st-pauls-explosive-text--1-corinthians-74)
+        - [3. The Two Grammars Compared](#3-the-two-grammars-compared)
+        - [4. Why This Distinction Is the Engine of the Whole Catechesis](#4-why-this-distinction-is-the-engine-of-the-whole-catechesis)
+        - [5. A Note on Sources and a Word of Caution](#5-a-note-on-sources-and-a-word-of-caution)
   - [Deep Dive: The "Language of the Body"](#deep-dive-the-language-of-the-body)
     - [1. The Foundational Premise: The Body Is Not a Thing But a Sign](#1-the-foundational-premise-the-body-is-not-a-thing-but-a-sign)
     - [2. The Two Fundamental Dimensions of the Language](#2-the-two-fundamental-dimensions-of-the-language)
@@ -309,6 +315,72 @@ The three states are not parallel categories but a **movement**:
 Together the three states describe the *original* condition of the human person as a **body ordained to gift** — a condition John Paul II summarizes elsewhere as the person's capacity to "fulfil the role of a 'sacrament'" (*Man and Woman He Created Them*, n. 11). The Fall shatters the sacramentality of the body; grace, in Christ, restores it — and the Theology of the Body exists precisely to recover that restored vocation in the lived experience of masculinity and femininity.
 
 If you'd like, I can go deeper on any one thread — e.g., the "language of the body" (audiences of Oct–Dec 1979), the "thlimmah"/deep sleep and its typology of baptism (1980 audiences), or how these states map onto the Catechism's teaching on original justice (CCC 375–379) — or I can package this into a formatted document.
+
+---
+
+#### The “Gift of Self” vs. the “Use of the Body” — Audiences of 17 and 31 October 1979
+
+This is where John Paul II does something philosophically sharp: he confronts the category of use itself. The distinction is not a moralistic prohibition (“don’t use people”) but an ontological claim about what changes when two people become “one flesh.” The two audiences form a diptych: 17 October expounds the Genesis side — “the two shall become one flesh” (Gen 2:24) — and 31 October confronts the hardest text in the whole catechesis for a modern ear: St. Paul’s words in 1 Corinthians 7:4.
+
+##### 1. The 17 October 1979 Audience: Unity as Mutual Donation, Not Mutual Possession
+
+The Genesis text of this audience is Genesis 2:24 — “Therefore a man shall leave father and mother and cling to his wife, and the two shall become one flesh.” The interpretive problem John Paul II faces is ancient: how can “one flesh” be true without either person vanishing into the other, or possessing the other?
+
+His answer turns on the person’s capacity for self-possession through self-gift. In the Personalist Subject (his philosophical work built on Max Scheler and on the declaration of St. John of the Cross at York), John Paul II establishes that a person is the only reality on earth of which it can be said that it possesses itself — sui iuris, “not at the disposal of anyone or anything but itself.” This is the “noble poverty of the person,” and it is the root of the whole distinction:
+
+To “use” a thing is to appropriate it for an end outside itself — to instrumentalize it.
+To give a person is possible only because that person is self-possessed. A gift of self is not the surrender of a thing but the free giving of one who owns himself.
+Hence the counterintuitive structure: the gift of self is possible only through the gift of self. The person “possesses his body only by offering it” — the classic formulation appears in Love and Responsibility: “the body… is the person’s, in such a way that it belongs to him only when it is given” — a phrase John Paul II takes, knowingly, from the era’s personalist debates but makes thoroughly his own. In the audience he presses the Genesis point: the “one flesh” is not a fusion that annihilates the two subjects, nor a contract between two utilizers of bodies. It is a communion in which each retains his or her personhood precisely by giving it — “love must fulfill the freedom of the other person” (cf. Love and Responsibility, ch. 8; later crystallized in Dignitas Personae and Amoris Laetitia 66: “love… has within it the gift of self”).
+
+The sign of this in the body is what he calls the language of the body: the conjugal act is the only human act in which a man can say, with his whole body, “I give you myself — for time and all eternity” ( marriage liturgy) — an act that is impossible to perform from a stance of use, because use takes and gift gives, and the two grammars are mutually exclusive.
+
+##### 2. The 31 October 1979 Audience: St. Paul’s “Explosive” Text — 1 Corinthians 7:4
+
+Here John Paul II does something most exegetes flinch at. Paul writes (1 Cor 7:4, following the Vulgate):
+
+“The wife does not have authority (exousian) over her own body, but the husband does; and likewise the husband does not have authority over his own body, but the wife does.”
+
+On the surface this reads like a surrender of personal ownership — a text that has been abused for centuries to justify conjugal power. John Paul II reads it, instead, as the most radical statement of self-gift in all Scripture — and he says so explicitly: he calls it a text that, rightly understood, abolishes the very category of ownership between spouses. His reading has three moves:
+
+(a) “Authority” is inverted, not exercised
+In fallen language, “power over another’s body” means domination. John Paul II insists that in Christ the meaning is reversed: the spouses’ mutual “power” (exousia) over one another’s body is not dominium but alienation — each freely surrenders, to the other, the right over his or her own body. This is the body-language of the “one flesh”: the act in which each says, with the body, what the liturgy sings — “take my body” — a total, mutual, non-proprietary surrender. He draws the parallel with Paul’s own self-understanding in 1 Cor 9:19 — “I have made myself a slave to all” — and with Christ’s kenosis: “He emptied himself, taking the form of a servant” (Phil 2:7). The conjugal act is a cruciform act: each surrenders the inalienable “ownness” of the body to the other.
+
+(b) The body is no longer “mine” — and that is its glory
+This is where the “use” category collapses. In the fallen order, I own my body and use it (or let it be used). In the gift order, the body ceases to be property and becomes sacrament — it is “not at home with itself” (non est hospes sibi, as the Fathers say) precisely because it has been given. John Paul II’s point is that Paul’s text, read phenomenologically, describes the disappearance of the subject-object gap: the other’s body is no longer an object I possess but a “sacrament” — a visible word of the invisible communion. To speak of “using” a spouse’s body, on this reading, is a category error: the spouse’s body is not res (a thing) but ego — another “I” made over to me as gift.
+
+© The ecclesial key: Ephesians 5 and the “great mystery”
+John Paul II then completes the circuit with Ephesians 5:25–32 — “Christ loved the Church and gave himself up for her… This is a profound mystery” — and with 1 Cor 6:13–20: “The body is for the Lord, and the Lord for the body… you are not your own; you were bought with a price.” The conjugal “one flesh” is thus configured to the eucharistic Body: the bodies of the baptized are “members of Christ” (1 Cor 6:15), and the spousal gift of body participates in Christ’s own gift of body on the Cross. The moral conclusion follows ontologically, not legally: you cannot use what belongs to Christ; you can only offer it. This is why, he says, conjugal morality is not casuistry but conformity to the sacrament — the body’s grammar is determined by the Body given up “for us” (Gal 2:20).
+
+##### 3. The Two Grammars Compared
+
+|                      | THE “USE OF THE BODY”                                          | THE “GIFT OF SELF”                                                                     |
+|----------------------|----------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| Ontological stance   |The body is a thing (res) I possess and instrumentalize         | The body is the person; self-possession is self-gift                                   |
+| Direction of the act | Appropriation — taking, consuming, possessing                  | Alienation — surrender, donation, kenosis (Phil 2:7)                                   |
+| What the body “says” | A lie: it signifies union while enacting use                   | Truth: it signifies and effects total self-gift                                        |
+| Freedom              | Freedom for the body — “sin that dwells in my members” (Rom 7) | Freedom in truth — “you are not your own; you are bought with a price” (1 Cor 6:19–20) |
+| Fruit                | Death — “those who live according to the flesh” (Rom 8:13)     | Life — “glorify God in your body” (1 Cor 6:20)                                         |
+| Icon                 | The fallen grasp: “the woman… and she took” (Gen 3:6)          | The cruciform gift: “who gave himself up for me” (Gal 2:20)                            |
+
+##### 4. Why This Distinction Is the Engine of the Whole Catechesis
+
+Three consequences follow that hold the entire Theology of the Body together:
+
+It relocates the moral life. Chastity is not the suppression of a desire but the preservation of the grammar of gift — the refusal to let the body’s language lie. This is why John Paul II calls the conjugal act “a school of mutual self-gift” and why he insists the moral law is the pedagogy of truthfulness, not a list of avoidances.
+
+It answers the “why is the body sacred?” question without dualism. The body is not sacred because matter is evil, nor because it is a biological function, but because it is the only visible sacrament of a self that is, by definition, invisible and gifted. “Use” de-sacramentalizes; “gift” re-sacramentalizes.
+
+It makes the Fall and Redemption a matter of language. The Fall is the moment the body’s language becomes a lie (Gen 3:7 — shame, hiding, the beginning of use); redemption is the restoration of the language — first in Christ’s own gifted body (“by his wounds we are healed,” Isa 53:5; “he made himself nothing,” Phil 2:7), then in the baptized body offered as “a living sacrifice, holy and acceptable to God” (Rom 12:1).
+
+##### 5. A Note on Sources and a Word of Caution
+
+A few honest remarks, since precision matters here: the 17 and 31 October 1979 audiences are part of the cycle later published as Man and Woman He Created Them: A Theology of the Body (the Pauline audiences on 1 Cor 7 fall in the late October 1979 block), and the definitive critical edition is the John Paul II General Audience archives (vatican.va / EWTN / the Pauline Press edition). If you want to cite these texts, the audios/transcripts are the reliable source — my paraphrases above are faithful to the substance of the teaching, but the exact wording of the audios should be checked against a transcript before formal citation. The most reliable written expansions of these same two audiences are:
+
+Love and Responsibility (1960), chs. 6–9 — the personalist norm, “the body does not belong to the person except when it is given” (Wojtyła’s own earlier formulation).
+Familiaris Consortio 11–14 — the “society of intimate life” as a “body” of gift, and the church of the body.
+Letter to Families 6–10 — the “nuptial meaning” and the Trinitarian foundation.
+
+---
 
 ## Deep Dive: The "Language of the Body"
 
