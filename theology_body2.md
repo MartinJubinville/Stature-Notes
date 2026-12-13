@@ -94,13 +94,8 @@ Karol Wojtyła’s *Love and Responsibility* (1960) is a philosophical precursor
 The human body makes the person present to others and gives personal love visible expression. In Genesis 2, the man and woman are able to recognize and receive one another as persons. John Paul II calls the body’s capacity to express love through a free gift of self its *spousal* or *nuptial* meaning. Marriage gives this capacity a distinctive expression. Continence for the Kingdom also expresses it through a free gift of self to God.
 
 > **CCC 2360** “Sexuality is ordered to the conjugal love of man and woman. In marriage the physical intimacy of the spouses becomes a sign and pledge of spiritual communion. Marriage bonds between baptized persons are sanctified by the sacrament.” — [Vatican source](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_6/iii_the_love_of_husband_and_wife.html)
-> “that capacity of expressing love, that love in which the person becomes a gift”
-
-— St. John Paul II, [General Audience, 16 January 1980](https://www.vatican.va/content/john-paul-ii/en/audiences/1980/documents/hf_jp-ii_aud_19800116.html).
-
-> “The body, and it alone, is capable of making visible what is invisible: the spiritual and the divine.”
-
-— St. John Paul II, [General Audience, 20 February 1980](https://www.vatican.va/content/john-paul-ii/en/audiences/1980/documents/hf_jp-ii_aud_19800220.html).
+> > “that capacity of expressing love, that love in which the person becomes a gift” — St. John Paul II, [General Audience, 16 January 1980](https://www.vatican.va/content/john-paul-ii/en/audiences/1980/documents/hf_jp-ii_aud_19800116.html).
+> >>“The body, and it alone, is capable of making visible what is invisible: the spiritual and the divine.” — St. John Paul II, [General Audience, 20 February 1980](https://www.vatican.va/content/john-paul-ii/en/audiences/1980/documents/hf_jp-ii_aud_19800220.html).
 
 John Paul II uses *primordial sacrament* in the February audience for the visible sign in creation that conveys God’s mystery of truth and love. This broad use of *sacrament* helps explain the relation between the created body and divine mystery. Christian marriage is a sacrament in the specific sense of one of the seven instituted by Christ.
 
@@ -128,9 +123,7 @@ The person has a dignity that precedes any act of giving. Freedom and self-posse
 
 “Man cannot live without love.” — St. John Paul II, [Redemptor hominis](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html), §10.
 
-> “man … cannot fully find himself except through a sincere gift of himself.”
-
-— Second Vatican Council, [Gaudium et spes](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html), §24, a recurrent source for John Paul II’s teaching.
+> “man … cannot fully find himself except through a sincere gift of himself.” — Second Vatican Council, [Gaudium et spes](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html), §24, a recurrent source for John Paul II’s teaching.
 
 The Incarnation and the Paschal Mystery give this vocation its Christian centre. Christ reveals human dignity and the vocation to love by giving himself for us. Saint Paul calls the body a temple of the Holy Spirit (1 Corinthians 6:19) and speaks of the redemption of our bodies (Romans 8:23).
 
@@ -145,8 +138,7 @@ Hosea 2:16–22 and Isaiah 54:5–8 describe God’s covenant fidelity through t
 > > This is the whole Christ, head and body, one formed from many . . . whether the head or members speak, it is Christ who speaks. He speaks in his role as the head (*ex persona capitis*) and in his role as body (*ex persona corporis*). What does this mean? "The two will become one flesh. This is a great mystery, and I am applying it to Christ and the Church." And the Lord himself says in the Gospel: "So they are no longer two, but one flesh." They are, in fact, two different persons, yet they are one in the conjugal union, . . . *as head, he calls himself the bridegroom, as body, he calls himself "bride."*
 >
 > [Vatican source](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_2_the_church_-_people_of_god,_body_of_christ,_temple_of_the_holy_spirit.index.html)
-> “Christ loved the church and gave himself up for her.”  
-> — Ephesians 5:25.
+>> “Christ loved the church and gave himself up for her.”  — Ephesians 5:25.
 
 Sacramental marriage makes Christ’s faithful love for the Church visible in the covenant of baptized spouses. Their consent establishes the marriage covenant. The Eucharist strengthens their vocation to a faithful and fruitful communion. Revelation 19:7–9 gives the image of the marriage supper of the Lamb, which the Communion invitation at Mass evokes. The Mass makes Christ’s sacrifice sacramentally present and anticipates the heavenly banquet.
 
@@ -187,9 +179,7 @@ John Paul II recognizes the distinctive excellence of continence for the Kingdom
 John Paul II develops a theme associated with St. Paul VI. Its concrete starting point is the dignity of each person in the family and in society. A civilization of love makes room for people whose needs can expose the limits of a culture governed by productivity or convenience. John Paul II names the family’s welcome of the elderly, the sick, and people with disabilities as one place where this commitment is tested. The family is a domestic church and a first school of how to make room for another person.
 
 > **CCC 2205** “The Christian family is a communion of persons, a sign and image of the communion of the Father and the Son in the Holy Spirit. In the procreation and education of children it reflects the Father's work of creation. It is called to partake of the prayer and sacrifice of Christ. Daily prayer and the reading of the Word of God strengthen it in charity. The Christian family has an evangelizing and missionary task.” — [Vatican source](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/i_the_family_in_gods_plan.index.html)
-> “Yes, the civilization of love is possible; it is not a utopia.”
-
-— St. John Paul II, [Letter to Families](https://www.vatican.va/content/john-paul-ii/en/letters/1994/documents/hf_jp-ii_let_02021994_families.html), §15.
+>> “Yes, the civilization of love is possible; it is not a utopia.” — St. John Paul II, [Letter to Families](https://www.vatican.va/content/john-paul-ii/en/letters/1994/documents/hf_jp-ii_let_02021994_families.html), §15.
 
 In *Evangelium vitae* John Paul II examines the social conditions that foster threats to human life. He also calls for a culture of life shaped by education, public responsibility, and practical care. His account of the blood of Christ and the gift of life supplies a scriptural and sacramental foundation for preaching on this theme.
 
