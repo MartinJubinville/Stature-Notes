@@ -93,6 +93,7 @@ Karol Wojtyła’s *Love and Responsibility* (1960) is a philosophical precursor
 
 The human body makes the person present to others and gives personal love visible expression. In Genesis 2, the man and woman are able to recognize and receive one another as persons. John Paul II calls the body’s capacity to express love through a free gift of self its *spousal* or *nuptial* meaning. Marriage gives this capacity a distinctive expression. Continence for the Kingdom also expresses it through a free gift of self to God.
 
+> **CCC 2360** “Sexuality is ordered to the conjugal love of man and woman. In marriage the physical intimacy of the spouses becomes a sign and pledge of spiritual communion. Marriage bonds between baptized persons are sanctified by the sacrament.” — [Vatican source](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_6/iii_the_love_of_husband_and_wife.html)
 > “that capacity of expressing love, that love in which the person becomes a gift”
 
 — St. John Paul II, [General Audience, 16 January 1980](https://www.vatican.va/content/john-paul-ii/en/audiences/1980/documents/hf_jp-ii_aud_19800116.html).
@@ -123,9 +124,9 @@ Read the audiences of [10 October 1979](https://www.vatican.va/content/john-paul
 
 The person has a dignity that precedes any act of giving. Freedom and self-possession make personal self-gift possible. In practice, self-gift calls for an active concern for another’s good, the freedom to offer oneself, and the willingness to receive another’s gift. The body participates in these acts through presence, fidelity, care, and sacrifice.
 
-> “Man cannot live without love.”
+> **CCC 357** “Being in the image of God the human individual possesses the dignity of a person, who is not just something, but someone. He is capable of self-knowledge, of self-possession and of freely giving himself and entering into communion with other persons. And he is called by grace to a covenant with his Creator, to offer him a response of faith and love that no other creature can give in his stead.” — [Vatican source](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_6_man.index.html)
 
-— St. John Paul II, [Redemptor hominis](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html), §10.
+“Man cannot live without love.” — St. John Paul II, [Redemptor hominis](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_04031979_redemptor-hominis.html), §10.
 
 > “man … cannot fully find himself except through a sincere gift of himself.”
 
@@ -139,6 +140,11 @@ Self-gift presupposes the unity of body and soul and the dignity of the embodied
 
 Hosea 2:16–22 and Isaiah 54:5–8 describe God’s covenant fidelity through the image of marriage. Ephesians 5:21–33 brings Genesis 2:24 into relation with Christ’s gift of himself for the Church. Read the passage from its opening appeal to mutual submission in reverence for Christ and its central example of the Bridegroom’s sacrificial love.
 
+> **CCC 796** The unity of Christ and the Church, head and members of one Body, also implies the distinction of the two within a personal relationship. This aspect is often expressed by the image of bridegroom and bride. The theme of Christ as Bridegroom of the Church was prepared for by the prophets and announced by John the Baptist. The Lord referred to himself as the "bridegroom." The Apostle speaks of the whole Church and of each of the faithful, members of his Body, as a bride "betrothed" to Christ the Lord so as to become but one spirit with him. The Church is the spotless bride of the spotless Lamb. "Christ loved the Church and gave himself up for her, that he might sanctify her." He has joined her with himself in an everlasting covenant and never stops caring for her as for his own body:
+>
+> > This is the whole Christ, head and body, one formed from many . . . whether the head or members speak, it is Christ who speaks. He speaks in his role as the head (*ex persona capitis*) and in his role as body (*ex persona corporis*). What does this mean? "The two will become one flesh. This is a great mystery, and I am applying it to Christ and the Church." And the Lord himself says in the Gospel: "So they are no longer two, but one flesh." They are, in fact, two different persons, yet they are one in the conjugal union, . . . *as head, he calls himself the bridegroom, as body, he calls himself "bride."*
+>
+> [Vatican source](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_2_the_church_-_people_of_god,_body_of_christ,_temple_of_the_holy_spirit.index.html)
 > “Christ loved the church and gave himself up for her.”  
 > — Ephesians 5:25.
 
@@ -149,6 +155,10 @@ Sacramental marriage makes Christ’s faithful love for the Church visible in th
 ## The Distinction Between "Being" and "Using" the Body
 
 The ethical question beneath the draft’s phrase “being versus using the body” is how we treat the person whose body we encounter. Wojtyła’s personalistic norm asks us to respond to the person with love. In marriage, words and bodily acts can express the same covenant. The spouses’ consent gives explicit voice to their gift, and their subsequent life together is called to make that promise visible.
+
+> **CCC 2337** “Chastity means the successful integration of sexuality within the person and thus the inner unity of man in his bodily and spiritual being. Sexuality, in which man's belonging to the bodily and biological world is expressed, becomes personal and truly human when it is integrated into the relationship of one person to another, in the complete and lifelong mutual gift of a man and a woman.
+>
+> The virtue of chastity therefore involves the integrity of the person and the integrality of the gift.” — [Vatican source](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_6/ii_the_vocation_to_chastity.index.html)
 
 The January 1983 catechesis examines how spouses reread the language of the body in truth in their consent. Physical union expresses the marital gift truthfully when it corresponds to the covenant and respects both spouses. Chastity integrates sexuality within the person and fosters the freedom necessary for fidelity. John Paul II applies the language of the body to the inseparability of the unitive and procreative meanings of the marital act. A marriage can be fruitful and a marital act morally open to life even when conception is impossible.
 
@@ -162,6 +172,12 @@ The Church distinguishes separation or tolerated civil divorce in certain circum
 
 In Matthew 19:12, Jesus speaks of those who renounce marriage for the sake of the Kingdom. In Matthew 22:30, he describes the risen life as one in which people neither marry nor are given in marriage. Freely chosen continence for the Kingdom bears witness now to the life of the resurrection. Marriage witnesses to Christ’s covenant love through the faithful gift of the spouses. Both vocations draw their meaning from Christ and call for grace, fidelity, and fruitful charity.
 
+> **CCC 1620** Both the sacrament of Matrimony and virginity for the Kingdom of God come from the Lord himself. It is he who gives them meaning and grants them the grace which is indispensable for living them out in conformity with his will. Esteem of virginity for the sake of the kingdom and the Christian understanding of marriage are inseparable, and they reinforce each other:
+>
+> > Whoever denigrates marriage also diminishes the glory of virginity. Whoever praises it makes virginity more admirable and resplendent. What appears good only in comparison with evil would not be truly good. The most excellent good is something even better than what is admitted to be good.
+>
+> [Vatican source](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_7/i_marriage_in_gods_plan.index.html)
+
 John Paul II recognizes the distinctive excellence of continence for the Kingdom in relation to the resurrection. He also teaches that marriage and continence illuminate one another. Neither the state of life nor its outward signs alone measure an individual’s holiness. In the resurrection the body shares in the fullness of life with God. The end of earthly marriage as a form of life leaves room for a deeper communion in God.
 
 [General Audience, 14 April 1982](https://www.vatican.va/content/john-paul-ii/it/audiences/1982/documents/hf_jp-ii_aud_19820414.html); [Catechism of the Catholic Church, §§1601–1620](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_7/i_marriage_in_gods_plan.index.html), especially §§1618–1620; [General Audience, 16 January 1980](https://www.vatican.va/content/john-paul-ii/en/audiences/1980/documents/hf_jp-ii_aud_19800116.html).
@@ -170,6 +186,7 @@ John Paul II recognizes the distinctive excellence of continence for the Kingdom
 
 John Paul II develops a theme associated with St. Paul VI. Its concrete starting point is the dignity of each person in the family and in society. A civilization of love makes room for people whose needs can expose the limits of a culture governed by productivity or convenience. John Paul II names the family’s welcome of the elderly, the sick, and people with disabilities as one place where this commitment is tested. The family is a domestic church and a first school of how to make room for another person.
 
+> **CCC 2205** “The Christian family is a communion of persons, a sign and image of the communion of the Father and the Son in the Holy Spirit. In the procreation and education of children it reflects the Father's work of creation. It is called to partake of the prayer and sacrifice of Christ. Daily prayer and the reading of the Word of God strengthen it in charity. The Christian family has an evangelizing and missionary task.” — [Vatican source](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/i_the_family_in_gods_plan.index.html)
 > “Yes, the civilization of love is possible; it is not a utopia.”
 
 — St. John Paul II, [Letter to Families](https://www.vatican.va/content/john-paul-ii/en/letters/1994/documents/hf_jp-ii_let_02021994_families.html), §15.
@@ -220,6 +237,8 @@ A person can give himself or herself freely because the person has self-awarenes
 ### 6. The Soteriological Climax: The Body Redeemed
 
 Romans 8:23 locates the redemption of the body within the hope of adoption. Christians begin to live this redemption in the Spirit and await its fullness in the resurrection. Ephesians 5:25 shows Christ’s embodied self-gift on the Cross as the pattern of faithful love.
+
+> **CCC 990** “The term "flesh" refers to man in his state of weakness and mortality. The "resurrection of the flesh" (the literal formulation of the Apostles' Creed) means not only that the immortal soul will live on after death, but that even our "mortal body" will come to life again.” — [Vatican source](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_11.index.html)
 
 ### 7. Summary of the Tenet
 
@@ -312,6 +331,8 @@ The language of the body is truthful when acts and intentions correspond to the 
 
 In the marriage rite, the spouses give voice to their consent. Their bodies belong to the personal history and covenant expressed in those words. Consent establishes the covenant, and conjugal life embodies it. [19 January 1983](https://www.vatican.va/content/john-paul-ii/it/audiences/1983/documents/hf_jp-ii_aud_19830119.html) examines how the language of the body enters the sign of the sacrament.
 
+> **CCC 1627** “The consent consists in a "human act by which the partners mutually give themselves to each other": "I take you to be my wife" - "I take you to be my husband." This consent that binds the spouses to each other finds its fulfillment in the two "becoming one flesh."” — [Vatican source](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_7/iii_matrimonial_consent.index.html)
+
 ### 4. The Fall and the Corruption of the Language
 
 Genesis 3 describes hiding, blame, and fracture. Concupiscence can bend a person’s perception toward possession and use. The Sermon on the Mount turns attention to how the heart looks at another person (Matthew 5:27–28). Bodily desire can be integrated by virtue and grace. Read [2 April 1980](https://www.vatican.va/content/john-paul-ii/en/audiences/1980/documents/hf_jp-ii_aud_19800402.html) for the transition from Genesis to the teaching on the heart.
@@ -352,9 +373,17 @@ The life of Father, Son, and Holy Spirit is the divine source and model of commu
 
 John 1:14 and 1 Corinthians 6:19–20 provide complementary starting points. The Word assumes our humanity, and Paul asks Christians to glorify God in their bodies. Ordinary activities such as caring for another, keeping vigil, or sharing a meal can become expressions of charity.
 
+> **CCC 364** The human body shares in the dignity of "the image of God": it is a human body precisely because it is animated by a spiritual soul, and it is the whole human person that is intended to become, in the body of Christ, a temple of the Spirit:
+>
+> > Man, though made of body and soul, is a unity. Through his very bodily condition he sums up in himself the elements of the material world. Through him they are thus brought to their highest perfection and can raise their voice in praise freely given to the Creator. For this reason man may not despise his bodily life. Rather he is obliged to regard his body as good and to hold it in honor since God has created it and will raise it up on the last day.
+>
+> [Vatican source](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_6_man.index.html)
+
 ### 5. Sacrifice, Freedom, and the Good of the Person
 
 Self-gift can involve sacrifice, as Christ’s love in Ephesians 5:25 shows. Two conditions protect its truth. First, the person gives freely. Second, charity seeks the true good of both persons and sets limits to cooperation with harm. A spouse who seeks safety or help can act in keeping with human dignity and the good of the family.
+
+> **CCC 2346** “Charity is the *form* of all the virtues. Under its influence, chastity appears as a school of the gift of the person. Self-mastery is ordered to the gift of self. Chastity leads him who practices it to become a witness to his neighbor of God's fidelity and loving kindness.” — [Vatican source](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_6/ii_the_vocation_to_chastity.index.html)
 
 ### 6. Why the Tenet Matters Structurally
 
@@ -473,6 +502,12 @@ The celibate vocation points to the resurrection, when people neither marry nor 
 
 Marriage points toward the Kingdom by making Christ’s covenant fidelity visible. The one-flesh union belongs to the present form of married life. The risen communion to which all Christians are called brings charity to fullness. The two vocations can illuminate one another through their different forms of self-gift.
 
+> **CCC 1642** *Christ is the source of this grace*. "Just as of old God encountered his people with a covenant of love and fidelity, so our Savior, the spouse of the Church, now encounters Christian spouses through the sacrament of Matrimony." Christ dwells with them, gives them the strength to take up their crosses and so follow him, to rise again after they have fallen, to forgive one another, to bear one another's burdens, to "be subject to one another out of reverence for Christ," and to love one another with supernatural, tender, and fruitful love. In the joys of their love and family life he gives them here on earth a foretaste of the wedding feast of the Lamb:
+>
+> > How can I ever express the happiness of a marriage joined by the Church, strengthened by an offering, sealed by a blessing, announced by angels, and ratified by the Father? . . . How wonderful the bond between two believers, now one in hope, one in desire, one in discipline, one in the same service! They are both children of one Father and servants of the same Master, undivided in spirit and flesh, truly two in one flesh. Where the flesh is one, one also is the spirit.
+>
+> [Vatican source](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_7/iv_the_effects_of_the_sacrament_of_matrimony.html)
+
 ### 5. The "Eschatological Dimension" Properly Understood
 
 | Stage | What it reveals |
@@ -509,6 +544,8 @@ The catecheses supply an account of the embodied person as capable of giving and
 ### 4. Countering the Culture of Death
 
 *Evangelium vitae* §§12 and 95–100 treats threats to life and the social work of fostering a culture of life. Education, practical care, and public responsibility shape that work. In §25, John Paul II reflects on the blood of Christ and the worth of human life.
+
+> **CCC 1932** “The duty of making oneself a neighbor to others and actively serving them becomes even more urgent when it involves the disadvantaged, in whatever area this may be. "As you did it to one of the least of these my brethren, you did it to me."” — [Vatican source](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html)
 
 ### 5. Quotations and Sources for Preaching
 
