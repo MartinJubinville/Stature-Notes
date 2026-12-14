@@ -201,6 +201,14 @@ The biblical foundation is 1 John 4:8, 16. The love Christians receive from God 
 
 ## Deep Dive: The Spousal Meaning of the Body
 
+> 3 And Pharisees came up to him and tested him by asking, “Is it lawful to divorce one’s wife for any cause?”
+4 He answered, “*Have you not read that he who made them from the beginning made them male and female*,
+5 and said, ‘*For this reason a man shall leave his father and mother and be joined to his wife, and the two shall become one flesh’?
+6 So they are no longer two but one flesh. What therefore God has joined together, let not man put asunder.*”
+7 They said to him, “Why then did Moses command one to give a certificate of divorce, and to put her away?”
+8 He said to them, “*For your hardness of heart Moses allowed you to divorce your wives, but from the beginning it was not so9 And I say to you: whoever divorces his wife, except for unchastity, and marries another, commits adultery.*” 10 The disciples said to him, “If such is the case of a man with his wife, it is not expedient to marry.”
+11 But he said to them, “*Not all men can receive this saying, but only those to whom it is given. 12 For there are eunuchs who have been so from birth, and there are eunuchs who have been made eunuchs by men, and there are eunuchs who have made themselves eunuchs for the sake of the kingdom of heaven. He who is able to receive this, let him receive it*” ” (*Mt* 19:3-12)
+
 John Paul II begins with Christ’s appeal to Genesis in Matthew 19:3–8. The question about marriage opens a wider inquiry into creation, freedom, and what bodily life can reveal about the human person.
 
 ### 1. The Tenet Stated Precisely
@@ -241,7 +249,7 @@ Romans 8:23 locates the redemption of the body within the hope of adoption. Chri
 
 ## Deep Dive: Original Solitude, Original Unity, and Original Innocence
 
-These aspects of the Genesis narrative illuminate one another. Solitude concerns the person’s distinctness, unity concerns communion, and nakedness without shame expresses innocence.
+These aspects of the Genesis narrative illuminate one another. Solitude concerns the person’s distinctness, unity concerns communion, and nakedness without shame expresses innocence. [Trinitarian likeness- FMJ]
 
 ### 1. Original Solitude — "It was not good that man should be alone" (Gen 2:18)
 
